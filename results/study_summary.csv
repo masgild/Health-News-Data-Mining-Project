@@ -1,0 +1,2 @@
+"snapshot","raw_tweets","raw_sources","tweets_in_year","selected_tweets","selected_sources","train_tweets","validation_tweets","validation_coverage","excluded_empty","excluded_train","excluded_validation","median_validation_tokens","vocabulary","selected_k","selected_seed","first_date","last_date"
+"6147b6ab17fb3783e29a7d8ea4537e0c4b6ee837",63326,16,26250,25769,12,20565,5127,0.99572732569431,77,55,22,5,2714,4,17,"2011-06-13","2015-04-09"

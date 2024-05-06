@@ -1,0 +1,4381 @@
+"date","source","tweets"
+"2014-01-01","BBC Health",4
+"2014-01-02","BBC Health",11
+"2014-01-03","BBC Health",7
+"2014-01-04","BBC Health",3
+"2014-01-05","BBC Health",2
+"2014-01-06","BBC Health",6
+"2014-01-07","BBC Health",4
+"2014-01-08","BBC Health",6
+"2014-01-09","BBC Health",10
+"2014-01-10","BBC Health",4
+"2014-01-11","BBC Health",2
+"2014-01-12","BBC Health",4
+"2014-01-13","BBC Health",11
+"2014-01-14","BBC Health",9
+"2014-01-15","BBC Health",7
+"2014-01-16","BBC Health",11
+"2014-01-17","BBC Health",5
+"2014-01-18","BBC Health",4
+"2014-01-19","BBC Health",1
+"2014-01-20","BBC Health",6
+"2014-01-21","BBC Health",18
+"2014-01-22","BBC Health",7
+"2014-01-23","BBC Health",9
+"2014-01-24","BBC Health",4
+"2014-01-25","BBC Health",3
+"2014-01-26","BBC Health",3
+"2014-01-27","BBC Health",8
+"2014-01-28","BBC Health",15
+"2014-01-29","BBC Health",5
+"2014-01-30","BBC Health",7
+"2014-01-31","BBC Health",6
+"2014-02-01","BBC Health",2
+"2014-02-02","BBC Health",3
+"2014-02-03","BBC Health",14
+"2014-02-04","BBC Health",11
+"2014-02-05","BBC Health",8
+"2014-02-06","BBC Health",10
+"2014-02-07","BBC Health",5
+"2014-02-08","BBC Health",2
+"2014-02-09","BBC Health",4
+"2014-02-10","BBC Health",6
+"2014-02-11","BBC Health",8
+"2014-02-12","BBC Health",10
+"2014-02-13","BBC Health",9
+"2014-02-14","BBC Health",5
+"2014-02-15","BBC Health",1
+"2014-02-16","BBC Health",2
+"2014-02-17","BBC Health",3
+"2014-02-18","BBC Health",9
+"2014-02-19","BBC Health",6
+"2014-02-20","BBC Health",8
+"2014-02-21","BBC Health",7
+"2014-02-22","BBC Health",3
+"2014-02-23","BBC Health",1
+"2014-02-24","BBC Health",10
+"2014-02-25","BBC Health",13
+"2014-02-26","BBC Health",12
+"2014-02-27","BBC Health",7
+"2014-02-28","BBC Health",7
+"2014-03-01","BBC Health",4
+"2014-03-02","BBC Health",2
+"2014-03-03","BBC Health",5
+"2014-03-04","BBC Health",11
+"2014-03-05","BBC Health",4
+"2014-03-06","BBC Health",12
+"2014-03-07","BBC Health",7
+"2014-03-08","BBC Health",1
+"2014-03-09","BBC Health",3
+"2014-03-10","BBC Health",11
+"2014-03-11","BBC Health",13
+"2014-03-12","BBC Health",7
+"2014-03-13","BBC Health",11
+"2014-03-14","BBC Health",7
+"2014-03-15","BBC Health",3
+"2014-03-16","BBC Health",2
+"2014-03-17","BBC Health",9
+"2014-03-18","BBC Health",15
+"2014-03-19","BBC Health",6
+"2014-03-20","BBC Health",6
+"2014-03-21","BBC Health",8
+"2014-03-22","BBC Health",4
+"2014-03-23","BBC Health",3
+"2014-03-24","BBC Health",9
+"2014-03-25","BBC Health",14
+"2014-03-26","BBC Health",10
+"2014-03-27","BBC Health",16
+"2014-03-28","BBC Health",16
+"2014-03-29","BBC Health",3
+"2014-03-30","BBC Health",4
+"2014-03-31","BBC Health",12
+"2014-04-01","BBC Health",9
+"2014-04-02","BBC Health",15
+"2014-04-03","BBC Health",12
+"2014-04-04","BBC Health",5
+"2014-04-05","BBC Health",3
+"2014-04-06","BBC Health",2
+"2014-04-07","BBC Health",2
+"2014-04-08","BBC Health",8
+"2014-04-09","BBC Health",4
+"2014-04-10","BBC Health",3
+"2014-04-11","BBC Health",10
+"2014-04-12","BBC Health",2
+"2014-04-13","BBC Health",0
+"2014-04-14","BBC Health",4
+"2014-04-15","BBC Health",9
+"2014-04-16","BBC Health",3
+"2014-04-17","BBC Health",7
+"2014-04-18","BBC Health",4
+"2014-04-19","BBC Health",2
+"2014-04-20","BBC Health",0
+"2014-04-21","BBC Health",3
+"2014-04-22","BBC Health",5
+"2014-04-23","BBC Health",8
+"2014-04-24","BBC Health",12
+"2014-04-25","BBC Health",5
+"2014-04-26","BBC Health",0
+"2014-04-27","BBC Health",1
+"2014-04-28","BBC Health",11
+"2014-04-29","BBC Health",12
+"2014-04-30","BBC Health",11
+"2014-05-01","BBC Health",10
+"2014-05-02","BBC Health",11
+"2014-05-03","BBC Health",6
+"2014-05-04","BBC Health",2
+"2014-05-05","BBC Health",6
+"2014-05-06","BBC Health",15
+"2014-05-07","BBC Health",6
+"2014-05-08","BBC Health",8
+"2014-05-09","BBC Health",9
+"2014-05-10","BBC Health",2
+"2014-05-11","BBC Health",1
+"2014-05-12","BBC Health",16
+"2014-05-13","BBC Health",18
+"2014-05-14","BBC Health",12
+"2014-05-15","BBC Health",9
+"2014-05-16","BBC Health",5
+"2014-05-17","BBC Health",2
+"2014-05-18","BBC Health",0
+"2014-05-19","BBC Health",8
+"2014-05-20","BBC Health",11
+"2014-05-21","BBC Health",5
+"2014-05-22","BBC Health",9
+"2014-05-23","BBC Health",7
+"2014-05-24","BBC Health",2
+"2014-05-25","BBC Health",1
+"2014-05-26","BBC Health",1
+"2014-05-27","BBC Health",9
+"2014-05-28","BBC Health",10
+"2014-05-29","BBC Health",10
+"2014-05-30","BBC Health",9
+"2014-05-31","BBC Health",2
+"2014-06-01","BBC Health",2
+"2014-06-02","BBC Health",8
+"2014-06-03","BBC Health",13
+"2014-06-04","BBC Health",5
+"2014-06-05","BBC Health",13
+"2014-06-06","BBC Health",7
+"2014-06-07","BBC Health",0
+"2014-06-08","BBC Health",1
+"2014-06-09","BBC Health",10
+"2014-06-10","BBC Health",11
+"2014-06-11","BBC Health",6
+"2014-06-12","BBC Health",5
+"2014-06-13","BBC Health",9
+"2014-06-14","BBC Health",0
+"2014-06-15","BBC Health",3
+"2014-06-16","BBC Health",14
+"2014-06-17","BBC Health",17
+"2014-06-18","BBC Health",8
+"2014-06-19","BBC Health",9
+"2014-06-20","BBC Health",8
+"2014-06-21","BBC Health",4
+"2014-06-22","BBC Health",3
+"2014-06-23","BBC Health",3
+"2014-06-24","BBC Health",10
+"2014-06-25","BBC Health",10
+"2014-06-26","BBC Health",17
+"2014-06-27","BBC Health",4
+"2014-06-28","BBC Health",1
+"2014-06-29","BBC Health",5
+"2014-06-30","BBC Health",3
+"2014-07-01","BBC Health",11
+"2014-07-02","BBC Health",12
+"2014-07-03","BBC Health",10
+"2014-07-04","BBC Health",9
+"2014-07-05","BBC Health",1
+"2014-07-06","BBC Health",3
+"2014-07-07","BBC Health",9
+"2014-07-08","BBC Health",11
+"2014-07-09","BBC Health",9
+"2014-07-10","BBC Health",8
+"2014-07-11","BBC Health",8
+"2014-07-12","BBC Health",7
+"2014-07-13","BBC Health",4
+"2014-07-14","BBC Health",6
+"2014-07-15","BBC Health",5
+"2014-07-16","BBC Health",8
+"2014-07-17","BBC Health",5
+"2014-07-18","BBC Health",7
+"2014-07-19","BBC Health",2
+"2014-07-20","BBC Health",3
+"2014-07-21","BBC Health",6
+"2014-07-22","BBC Health",12
+"2014-07-23","BBC Health",6
+"2014-07-24","BBC Health",9
+"2014-07-25","BBC Health",9
+"2014-07-26","BBC Health",6
+"2014-07-27","BBC Health",3
+"2014-07-28","BBC Health",7
+"2014-07-29","BBC Health",10
+"2014-07-30","BBC Health",4
+"2014-07-31","BBC Health",12
+"2014-08-01","BBC Health",7
+"2014-08-02","BBC Health",5
+"2014-08-03","BBC Health",6
+"2014-08-04","BBC Health",6
+"2014-08-05","BBC Health",8
+"2014-08-06","BBC Health",9
+"2014-08-07","BBC Health",9
+"2014-08-08","BBC Health",8
+"2014-08-09","BBC Health",6
+"2014-08-10","BBC Health",3
+"2014-08-11","BBC Health",7
+"2014-08-12","BBC Health",5
+"2014-08-13","BBC Health",11
+"2014-08-14","BBC Health",5
+"2014-08-15","BBC Health",6
+"2014-08-16","BBC Health",4
+"2014-08-17","BBC Health",3
+"2014-08-18","BBC Health",3
+"2014-08-19","BBC Health",3
+"2014-08-20","BBC Health",10
+"2014-08-21","BBC Health",13
+"2014-08-22","BBC Health",7
+"2014-08-23","BBC Health",5
+"2014-08-24","BBC Health",4
+"2014-08-25","BBC Health",1
+"2014-08-26","BBC Health",8
+"2014-08-27","BBC Health",5
+"2014-08-28","BBC Health",8
+"2014-08-29","BBC Health",6
+"2014-08-30","BBC Health",0
+"2014-08-31","BBC Health",6
+"2014-09-01","BBC Health",6
+"2014-09-02","BBC Health",5
+"2014-09-03","BBC Health",10
+"2014-09-04","BBC Health",5
+"2014-09-05","BBC Health",6
+"2014-09-06","BBC Health",7
+"2014-09-07","BBC Health",3
+"2014-09-08","BBC Health",13
+"2014-09-09","BBC Health",3
+"2014-09-10","BBC Health",10
+"2014-09-11","BBC Health",6
+"2014-09-12","BBC Health",4
+"2014-09-13","BBC Health",3
+"2014-09-14","BBC Health",3
+"2014-09-15","BBC Health",7
+"2014-09-16","BBC Health",13
+"2014-09-17","BBC Health",7
+"2014-09-18","BBC Health",9
+"2014-09-19","BBC Health",4
+"2014-09-20","BBC Health",2
+"2014-09-21","BBC Health",4
+"2014-09-22","BBC Health",4
+"2014-09-23","BBC Health",6
+"2014-09-24","BBC Health",6
+"2014-09-25","BBC Health",4
+"2014-09-26","BBC Health",8
+"2014-09-27","BBC Health",1
+"2014-09-28","BBC Health",2
+"2014-09-29","BBC Health",4
+"2014-09-30","BBC Health",10
+"2014-10-01","BBC Health",9
+"2014-10-02","BBC Health",12
+"2014-10-03","BBC Health",10
+"2014-10-04","BBC Health",7
+"2014-10-05","BBC Health",3
+"2014-10-06","BBC Health",7
+"2014-10-07","BBC Health",12
+"2014-10-08","BBC Health",12
+"2014-10-09","BBC Health",13
+"2014-10-10","BBC Health",9
+"2014-10-11","BBC Health",8
+"2014-10-12","BBC Health",5
+"2014-10-13","BBC Health",14
+"2014-10-14","BBC Health",13
+"2014-10-15","BBC Health",6
+"2014-10-16","BBC Health",14
+"2014-10-17","BBC Health",12
+"2014-10-18","BBC Health",2
+"2014-10-19","BBC Health",9
+"2014-10-20","BBC Health",10
+"2014-10-21","BBC Health",12
+"2014-10-22","BBC Health",15
+"2014-10-23","BBC Health",8
+"2014-10-24","BBC Health",9
+"2014-10-25","BBC Health",3
+"2014-10-26","BBC Health",1
+"2014-10-27","BBC Health",5
+"2014-10-28","BBC Health",6
+"2014-10-29","BBC Health",12
+"2014-10-30","BBC Health",13
+"2014-10-31","BBC Health",7
+"2014-11-01","BBC Health",6
+"2014-11-02","BBC Health",1
+"2014-11-03","BBC Health",8
+"2014-11-04","BBC Health",8
+"2014-11-05","BBC Health",4
+"2014-11-06","BBC Health",10
+"2014-11-07","BBC Health",2
+"2014-11-08","BBC Health",4
+"2014-11-09","BBC Health",1
+"2014-11-10","BBC Health",9
+"2014-11-11","BBC Health",8
+"2014-11-12","BBC Health",11
+"2014-11-13","BBC Health",10
+"2014-11-14","BBC Health",6
+"2014-11-15","BBC Health",6
+"2014-11-16","BBC Health",6
+"2014-11-17","BBC Health",18
+"2014-11-18","BBC Health",14
+"2014-11-19","BBC Health",13
+"2014-11-20","BBC Health",10
+"2014-11-21","BBC Health",8
+"2014-11-22","BBC Health",4
+"2014-11-23","BBC Health",3
+"2014-11-24","BBC Health",10
+"2014-11-25","BBC Health",8
+"2014-11-26","BBC Health",9
+"2014-11-27","BBC Health",13
+"2014-11-28","BBC Health",9
+"2014-11-29","BBC Health",6
+"2014-11-30","BBC Health",2
+"2014-12-01","BBC Health",16
+"2014-12-02","BBC Health",16
+"2014-12-03","BBC Health",9
+"2014-12-04","BBC Health",6
+"2014-12-05","BBC Health",14
+"2014-12-06","BBC Health",7
+"2014-12-07","BBC Health",1
+"2014-12-08","BBC Health",10
+"2014-12-09","BBC Health",9
+"2014-12-10","BBC Health",10
+"2014-12-11","BBC Health",8
+"2014-12-12","BBC Health",8
+"2014-12-13","BBC Health",1
+"2014-12-14","BBC Health",1
+"2014-12-15","BBC Health",8
+"2014-12-16","BBC Health",10
+"2014-12-17","BBC Health",12
+"2014-12-18","BBC Health",7
+"2014-12-19","BBC Health",12
+"2014-12-20","BBC Health",2
+"2014-12-21","BBC Health",3
+"2014-12-22","BBC Health",2
+"2014-12-23","BBC Health",11
+"2014-12-24","BBC Health",7
+"2014-12-25","BBC Health",3
+"2014-12-26","BBC Health",6
+"2014-12-27","BBC Health",1
+"2014-12-28","BBC Health",3
+"2014-12-29","BBC Health",6
+"2014-12-30","BBC Health",7
+"2014-12-31","BBC Health",3
+"2014-01-01","CBC Health",2
+"2014-01-02","CBC Health",7
+"2014-01-03","CBC Health",6
+"2014-01-04","CBC Health",0
+"2014-01-05","CBC Health",0
+"2014-01-06","CBC Health",8
+"2014-01-07","CBC Health",4
+"2014-01-08","CBC Health",7
+"2014-01-09","CBC Health",7
+"2014-01-10","CBC Health",8
+"2014-01-11","CBC Health",0
+"2014-01-12","CBC Health",0
+"2014-01-13","CBC Health",6
+"2014-01-14","CBC Health",6
+"2014-01-15","CBC Health",10
+"2014-01-16","CBC Health",13
+"2014-01-17","CBC Health",7
+"2014-01-18","CBC Health",0
+"2014-01-19","CBC Health",2
+"2014-01-20","CBC Health",4
+"2014-01-21","CBC Health",6
+"2014-01-22","CBC Health",5
+"2014-01-23","CBC Health",10
+"2014-01-24","CBC Health",3
+"2014-01-25","CBC Health",1
+"2014-01-26","CBC Health",1
+"2014-01-27","CBC Health",4
+"2014-01-28","CBC Health",4
+"2014-01-29","CBC Health",5
+"2014-01-30","CBC Health",2
+"2014-01-31","CBC Health",8
+"2014-02-01","CBC Health",0
+"2014-02-02","CBC Health",2
+"2014-02-03","CBC Health",8
+"2014-02-04","CBC Health",6
+"2014-02-05","CBC Health",6
+"2014-02-06","CBC Health",10
+"2014-02-07","CBC Health",5
+"2014-02-08","CBC Health",0
+"2014-02-09","CBC Health",1
+"2014-02-10","CBC Health",6
+"2014-02-11","CBC Health",5
+"2014-02-12","CBC Health",3
+"2014-02-13","CBC Health",8
+"2014-02-14","CBC Health",4
+"2014-02-15","CBC Health",1
+"2014-02-16","CBC Health",1
+"2014-02-17","CBC Health",2
+"2014-02-18","CBC Health",5
+"2014-02-19","CBC Health",10
+"2014-02-20","CBC Health",6
+"2014-02-21","CBC Health",6
+"2014-02-22","CBC Health",1
+"2014-02-23","CBC Health",0
+"2014-02-24","CBC Health",8
+"2014-02-25","CBC Health",3
+"2014-02-26","CBC Health",8
+"2014-02-27","CBC Health",3
+"2014-02-28","CBC Health",4
+"2014-03-01","CBC Health",1
+"2014-03-02","CBC Health",0
+"2014-03-03","CBC Health",6
+"2014-03-04","CBC Health",4
+"2014-03-05","CBC Health",2
+"2014-03-06","CBC Health",7
+"2014-03-07","CBC Health",3
+"2014-03-08","CBC Health",2
+"2014-03-09","CBC Health",2
+"2014-03-10","CBC Health",6
+"2014-03-11","CBC Health",6
+"2014-03-12","CBC Health",6
+"2014-03-13","CBC Health",8
+"2014-03-14","CBC Health",5
+"2014-03-15","CBC Health",1
+"2014-03-16","CBC Health",3
+"2014-03-17","CBC Health",3
+"2014-03-18","CBC Health",7
+"2014-03-19","CBC Health",3
+"2014-03-20","CBC Health",5
+"2014-03-21","CBC Health",6
+"2014-03-22","CBC Health",0
+"2014-03-23","CBC Health",0
+"2014-03-24","CBC Health",6
+"2014-03-25","CBC Health",8
+"2014-03-26","CBC Health",8
+"2014-03-27","CBC Health",9
+"2014-03-28","CBC Health",4
+"2014-03-29","CBC Health",1
+"2014-03-30","CBC Health",0
+"2014-03-31","CBC Health",7
+"2014-04-01","CBC Health",7
+"2014-04-02","CBC Health",8
+"2014-04-03","CBC Health",8
+"2014-04-04","CBC Health",7
+"2014-04-05","CBC Health",1
+"2014-04-06","CBC Health",3
+"2014-04-07","CBC Health",5
+"2014-04-08","CBC Health",8
+"2014-04-09","CBC Health",7
+"2014-04-10","CBC Health",9
+"2014-04-11","CBC Health",8
+"2014-04-12","CBC Health",0
+"2014-04-13","CBC Health",1
+"2014-04-14","CBC Health",7
+"2014-04-15","CBC Health",4
+"2014-04-16","CBC Health",5
+"2014-04-17","CBC Health",10
+"2014-04-18","CBC Health",5
+"2014-04-19","CBC Health",1
+"2014-04-20","CBC Health",1
+"2014-04-21","CBC Health",1
+"2014-04-22","CBC Health",5
+"2014-04-23","CBC Health",7
+"2014-04-24","CBC Health",5
+"2014-04-25","CBC Health",1
+"2014-04-26","CBC Health",1
+"2014-04-27","CBC Health",2
+"2014-04-28","CBC Health",8
+"2014-04-29","CBC Health",8
+"2014-04-30","CBC Health",3
+"2014-05-01","CBC Health",9
+"2014-05-02","CBC Health",10
+"2014-05-03","CBC Health",1
+"2014-05-04","CBC Health",1
+"2014-05-05","CBC Health",8
+"2014-05-06","CBC Health",12
+"2014-05-07","CBC Health",5
+"2014-05-08","CBC Health",8
+"2014-05-09","CBC Health",8
+"2014-05-10","CBC Health",3
+"2014-05-11","CBC Health",1
+"2014-05-12","CBC Health",9
+"2014-05-13","CBC Health",8
+"2014-05-14","CBC Health",8
+"2014-05-15","CBC Health",5
+"2014-05-16","CBC Health",7
+"2014-05-17","CBC Health",1
+"2014-05-18","CBC Health",1
+"2014-05-19","CBC Health",8
+"2014-05-20","CBC Health",6
+"2014-05-21","CBC Health",4
+"2014-05-22","CBC Health",11
+"2014-05-23","CBC Health",7
+"2014-05-24","CBC Health",2
+"2014-05-25","CBC Health",0
+"2014-05-26","CBC Health",7
+"2014-05-27","CBC Health",9
+"2014-05-28","CBC Health",2
+"2014-05-29","CBC Health",10
+"2014-05-30","CBC Health",8
+"2014-05-31","CBC Health",3
+"2014-06-01","CBC Health",4
+"2014-06-02","CBC Health",4
+"2014-06-03","CBC Health",8
+"2014-06-04","CBC Health",7
+"2014-06-05","CBC Health",8
+"2014-06-06","CBC Health",3
+"2014-06-07","CBC Health",0
+"2014-06-08","CBC Health",2
+"2014-06-09","CBC Health",6
+"2014-06-10","CBC Health",5
+"2014-06-11","CBC Health",5
+"2014-06-12","CBC Health",11
+"2014-06-13","CBC Health",6
+"2014-06-14","CBC Health",1
+"2014-06-15","CBC Health",1
+"2014-06-16","CBC Health",6
+"2014-06-17","CBC Health",8
+"2014-06-18","CBC Health",6
+"2014-06-19","CBC Health",4
+"2014-06-20","CBC Health",8
+"2014-06-21","CBC Health",2
+"2014-06-22","CBC Health",2
+"2014-06-23","CBC Health",5
+"2014-06-24","CBC Health",6
+"2014-06-25","CBC Health",13
+"2014-06-26","CBC Health",7
+"2014-06-27","CBC Health",10
+"2014-06-28","CBC Health",4
+"2014-06-29","CBC Health",1
+"2014-06-30","CBC Health",9
+"2014-07-01","CBC Health",6
+"2014-07-02","CBC Health",9
+"2014-07-03","CBC Health",12
+"2014-07-04","CBC Health",3
+"2014-07-05","CBC Health",1
+"2014-07-06","CBC Health",1
+"2014-07-07","CBC Health",4
+"2014-07-08","CBC Health",9
+"2014-07-09","CBC Health",8
+"2014-07-10","CBC Health",9
+"2014-07-11","CBC Health",5
+"2014-07-12","CBC Health",2
+"2014-07-13","CBC Health",1
+"2014-07-14","CBC Health",8
+"2014-07-15","CBC Health",9
+"2014-07-16","CBC Health",9
+"2014-07-17","CBC Health",11
+"2014-07-18","CBC Health",8
+"2014-07-19","CBC Health",0
+"2014-07-20","CBC Health",3
+"2014-07-21","CBC Health",5
+"2014-07-22","CBC Health",7
+"2014-07-23","CBC Health",8
+"2014-07-24","CBC Health",7
+"2014-07-25","CBC Health",7
+"2014-07-26","CBC Health",0
+"2014-07-27","CBC Health",0
+"2014-07-28","CBC Health",2
+"2014-07-29","CBC Health",7
+"2014-07-30","CBC Health",3
+"2014-07-31","CBC Health",4
+"2014-08-01","CBC Health",2
+"2014-08-02","CBC Health",1
+"2014-08-03","CBC Health",2
+"2014-08-04","CBC Health",9
+"2014-08-05","CBC Health",8
+"2014-08-06","CBC Health",8
+"2014-08-07","CBC Health",8
+"2014-08-08","CBC Health",5
+"2014-08-09","CBC Health",2
+"2014-08-10","CBC Health",2
+"2014-08-11","CBC Health",7
+"2014-08-12","CBC Health",5
+"2014-08-13","CBC Health",7
+"2014-08-14","CBC Health",9
+"2014-08-15","CBC Health",8
+"2014-08-16","CBC Health",2
+"2014-08-17","CBC Health",1
+"2014-08-18","CBC Health",9
+"2014-08-19","CBC Health",5
+"2014-08-20","CBC Health",12
+"2014-08-21","CBC Health",10
+"2014-08-22","CBC Health",10
+"2014-08-23","CBC Health",7
+"2014-08-24","CBC Health",2
+"2014-08-25","CBC Health",7
+"2014-08-26","CBC Health",8
+"2014-08-27","CBC Health",11
+"2014-08-28","CBC Health",13
+"2014-08-29","CBC Health",12
+"2014-08-30","CBC Health",6
+"2014-08-31","CBC Health",2
+"2014-09-01","CBC Health",7
+"2014-09-02","CBC Health",8
+"2014-09-03","CBC Health",6
+"2014-09-04","CBC Health",13
+"2014-09-05","CBC Health",10
+"2014-09-06","CBC Health",2
+"2014-09-07","CBC Health",3
+"2014-09-08","CBC Health",8
+"2014-09-09","CBC Health",12
+"2014-09-10","CBC Health",5
+"2014-09-11","CBC Health",5
+"2014-09-12","CBC Health",8
+"2014-09-13","CBC Health",2
+"2014-09-14","CBC Health",1
+"2014-09-15","CBC Health",10
+"2014-09-16","CBC Health",10
+"2014-09-17","CBC Health",11
+"2014-09-18","CBC Health",13
+"2014-09-19","CBC Health",6
+"2014-09-20","CBC Health",0
+"2014-09-21","CBC Health",2
+"2014-09-22","CBC Health",8
+"2014-09-23","CBC Health",12
+"2014-09-24","CBC Health",9
+"2014-09-25","CBC Health",8
+"2014-09-26","CBC Health",10
+"2014-09-27","CBC Health",3
+"2014-09-28","CBC Health",4
+"2014-09-29","CBC Health",13
+"2014-09-30","CBC Health",21
+"2014-10-01","CBC Health",16
+"2014-10-02","CBC Health",15
+"2014-10-03","CBC Health",14
+"2014-10-04","CBC Health",5
+"2014-10-05","CBC Health",2
+"2014-10-06","CBC Health",10
+"2014-10-07","CBC Health",14
+"2014-10-08","CBC Health",12
+"2014-10-09","CBC Health",8
+"2014-10-10","CBC Health",8
+"2014-10-11","CBC Health",2
+"2014-10-12","CBC Health",2
+"2014-10-13","CBC Health",13
+"2014-10-14","CBC Health",12
+"2014-10-15","CBC Health",13
+"2014-10-16","CBC Health",15
+"2014-10-17","CBC Health",15
+"2014-10-18","CBC Health",1
+"2014-10-19","CBC Health",1
+"2014-10-20","CBC Health",8
+"2014-10-21","CBC Health",20
+"2014-10-22","CBC Health",13
+"2014-10-23","CBC Health",8
+"2014-10-24","CBC Health",13
+"2014-10-25","CBC Health",4
+"2014-10-26","CBC Health",2
+"2014-10-27","CBC Health",8
+"2014-10-28","CBC Health",7
+"2014-10-29","CBC Health",6
+"2014-10-30","CBC Health",9
+"2014-10-31","CBC Health",8
+"2014-11-01","CBC Health",6
+"2014-11-02","CBC Health",5
+"2014-11-03","CBC Health",9
+"2014-11-04","CBC Health",9
+"2014-11-05","CBC Health",5
+"2014-11-06","CBC Health",11
+"2014-11-07","CBC Health",15
+"2014-11-08","CBC Health",2
+"2014-11-09","CBC Health",1
+"2014-11-10","CBC Health",5
+"2014-11-11","CBC Health",5
+"2014-11-12","CBC Health",8
+"2014-11-13","CBC Health",11
+"2014-11-14","CBC Health",14
+"2014-11-15","CBC Health",0
+"2014-11-16","CBC Health",0
+"2014-11-17","CBC Health",8
+"2014-11-18","CBC Health",10
+"2014-11-19","CBC Health",9
+"2014-11-20","CBC Health",11
+"2014-11-21","CBC Health",9
+"2014-11-22","CBC Health",1
+"2014-11-23","CBC Health",0
+"2014-11-24","CBC Health",11
+"2014-11-25","CBC Health",14
+"2014-11-26","CBC Health",9
+"2014-11-27","CBC Health",8
+"2014-11-28","CBC Health",5
+"2014-11-29","CBC Health",1
+"2014-11-30","CBC Health",0
+"2014-12-01","CBC Health",11
+"2014-12-02","CBC Health",8
+"2014-12-03","CBC Health",10
+"2014-12-04","CBC Health",9
+"2014-12-05","CBC Health",7
+"2014-12-06","CBC Health",1
+"2014-12-07","CBC Health",2
+"2014-12-08","CBC Health",8
+"2014-12-09","CBC Health",8
+"2014-12-10","CBC Health",3
+"2014-12-11","CBC Health",12
+"2014-12-12","CBC Health",7
+"2014-12-13","CBC Health",1
+"2014-12-14","CBC Health",0
+"2014-12-15","CBC Health",7
+"2014-12-16","CBC Health",9
+"2014-12-17","CBC Health",8
+"2014-12-18","CBC Health",5
+"2014-12-19","CBC Health",2
+"2014-12-20","CBC Health",3
+"2014-12-21","CBC Health",1
+"2014-12-22","CBC Health",6
+"2014-12-23","CBC Health",10
+"2014-12-24","CBC Health",6
+"2014-12-25","CBC Health",0
+"2014-12-26","CBC Health",3
+"2014-12-27","CBC Health",1
+"2014-12-28","CBC Health",2
+"2014-12-29","CBC Health",3
+"2014-12-30","CBC Health",8
+"2014-12-31","CBC Health",5
+"2014-01-01","CNN Health",5
+"2014-01-02","CNN Health",6
+"2014-01-03","CNN Health",10
+"2014-01-04","CNN Health",0
+"2014-01-05","CNN Health",0
+"2014-01-06","CNN Health",7
+"2014-01-07","CNN Health",9
+"2014-01-08","CNN Health",6
+"2014-01-09","CNN Health",6
+"2014-01-10","CNN Health",5
+"2014-01-11","CNN Health",2
+"2014-01-12","CNN Health",1
+"2014-01-13","CNN Health",8
+"2014-01-14","CNN Health",5
+"2014-01-15","CNN Health",6
+"2014-01-16","CNN Health",6
+"2014-01-17","CNN Health",6
+"2014-01-18","CNN Health",2
+"2014-01-19","CNN Health",1
+"2014-01-20","CNN Health",4
+"2014-01-21","CNN Health",5
+"2014-01-22","CNN Health",5
+"2014-01-23","CNN Health",5
+"2014-01-24","CNN Health",12
+"2014-01-25","CNN Health",0
+"2014-01-26","CNN Health",0
+"2014-01-27","CNN Health",3
+"2014-01-28","CNN Health",5
+"2014-01-29","CNN Health",4
+"2014-01-30","CNN Health",4
+"2014-01-31","CNN Health",36
+"2014-02-01","CNN Health",0
+"2014-02-02","CNN Health",0
+"2014-02-03","CNN Health",4
+"2014-02-04","CNN Health",4
+"2014-02-05","CNN Health",6
+"2014-02-06","CNN Health",4
+"2014-02-07","CNN Health",9
+"2014-02-08","CNN Health",0
+"2014-02-09","CNN Health",0
+"2014-02-10","CNN Health",5
+"2014-02-11","CNN Health",3
+"2014-02-12","CNN Health",6
+"2014-02-13","CNN Health",4
+"2014-02-14","CNN Health",4
+"2014-02-15","CNN Health",0
+"2014-02-16","CNN Health",0
+"2014-02-17","CNN Health",4
+"2014-02-18","CNN Health",3
+"2014-02-19","CNN Health",5
+"2014-02-20","CNN Health",3
+"2014-02-21","CNN Health",5
+"2014-02-22","CNN Health",0
+"2014-02-23","CNN Health",0
+"2014-02-24","CNN Health",6
+"2014-02-25","CNN Health",4
+"2014-02-26","CNN Health",3
+"2014-02-27","CNN Health",3
+"2014-02-28","CNN Health",14
+"2014-03-01","CNN Health",0
+"2014-03-02","CNN Health",0
+"2014-03-03","CNN Health",5
+"2014-03-04","CNN Health",5
+"2014-03-05","CNN Health",5
+"2014-03-06","CNN Health",5
+"2014-03-07","CNN Health",7
+"2014-03-08","CNN Health",0
+"2014-03-09","CNN Health",0
+"2014-03-10","CNN Health",6
+"2014-03-11","CNN Health",5
+"2014-03-12","CNN Health",9
+"2014-03-13","CNN Health",5
+"2014-03-14","CNN Health",6
+"2014-03-15","CNN Health",0
+"2014-03-16","CNN Health",0
+"2014-03-17","CNN Health",5
+"2014-03-18","CNN Health",5
+"2014-03-19","CNN Health",5
+"2014-03-20","CNN Health",5
+"2014-03-21","CNN Health",3
+"2014-03-22","CNN Health",0
+"2014-03-23","CNN Health",0
+"2014-03-24","CNN Health",8
+"2014-03-25","CNN Health",10
+"2014-03-26","CNN Health",7
+"2014-03-27","CNN Health",7
+"2014-03-28","CNN Health",5
+"2014-03-29","CNN Health",3
+"2014-03-30","CNN Health",0
+"2014-03-31","CNN Health",8
+"2014-04-01","CNN Health",8
+"2014-04-02","CNN Health",8
+"2014-04-03","CNN Health",6
+"2014-04-04","CNN Health",2
+"2014-04-05","CNN Health",0
+"2014-04-06","CNN Health",0
+"2014-04-07","CNN Health",5
+"2014-04-08","CNN Health",7
+"2014-04-09","CNN Health",35
+"2014-04-10","CNN Health",7
+"2014-04-11","CNN Health",8
+"2014-04-12","CNN Health",1
+"2014-04-13","CNN Health",0
+"2014-04-14","CNN Health",5
+"2014-04-15","CNN Health",9
+"2014-04-16","CNN Health",5
+"2014-04-17","CNN Health",8
+"2014-04-18","CNN Health",7
+"2014-04-19","CNN Health",1
+"2014-04-20","CNN Health",1
+"2014-04-21","CNN Health",8
+"2014-04-22","CNN Health",10
+"2014-04-23","CNN Health",56
+"2014-04-24","CNN Health",9
+"2014-04-25","CNN Health",6
+"2014-04-26","CNN Health",4
+"2014-04-27","CNN Health",4
+"2014-04-28","CNN Health",11
+"2014-04-29","CNN Health",5
+"2014-04-30","CNN Health",3
+"2014-05-01","CNN Health",8
+"2014-05-02","CNN Health",8
+"2014-05-03","CNN Health",0
+"2014-05-04","CNN Health",0
+"2014-05-05","CNN Health",7
+"2014-05-06","CNN Health",6
+"2014-05-07","CNN Health",4
+"2014-05-08","CNN Health",7
+"2014-05-09","CNN Health",6
+"2014-05-10","CNN Health",1
+"2014-05-11","CNN Health",1
+"2014-05-12","CNN Health",5
+"2014-05-13","CNN Health",9
+"2014-05-14","CNN Health",7
+"2014-05-15","CNN Health",7
+"2014-05-16","CNN Health",7
+"2014-05-17","CNN Health",0
+"2014-05-18","CNN Health",0
+"2014-05-19","CNN Health",5
+"2014-05-20","CNN Health",6
+"2014-05-21","CNN Health",5
+"2014-05-22","CNN Health",4
+"2014-05-23","CNN Health",8
+"2014-05-24","CNN Health",0
+"2014-05-25","CNN Health",0
+"2014-05-26","CNN Health",1
+"2014-05-27","CNN Health",2
+"2014-05-28","CNN Health",5
+"2014-05-29","CNN Health",3
+"2014-05-30","CNN Health",3
+"2014-05-31","CNN Health",0
+"2014-06-01","CNN Health",0
+"2014-06-02","CNN Health",5
+"2014-06-03","CNN Health",8
+"2014-06-04","CNN Health",5
+"2014-06-05","CNN Health",5
+"2014-06-06","CNN Health",4
+"2014-06-07","CNN Health",0
+"2014-06-08","CNN Health",0
+"2014-06-09","CNN Health",3
+"2014-06-10","CNN Health",6
+"2014-06-11","CNN Health",2
+"2014-06-12","CNN Health",3
+"2014-06-13","CNN Health",4
+"2014-06-14","CNN Health",4
+"2014-06-15","CNN Health",1
+"2014-06-16","CNN Health",5
+"2014-06-17","CNN Health",5
+"2014-06-18","CNN Health",2
+"2014-06-19","CNN Health",6
+"2014-06-20","CNN Health",4
+"2014-06-21","CNN Health",0
+"2014-06-22","CNN Health",0
+"2014-06-23","CNN Health",5
+"2014-06-24","CNN Health",6
+"2014-06-25","CNN Health",6
+"2014-06-26","CNN Health",6
+"2014-06-27","CNN Health",7
+"2014-06-28","CNN Health",0
+"2014-06-29","CNN Health",0
+"2014-06-30","CNN Health",5
+"2014-07-01","CNN Health",4
+"2014-07-02","CNN Health",6
+"2014-07-03","CNN Health",3
+"2014-07-04","CNN Health",5
+"2014-07-05","CNN Health",1
+"2014-07-06","CNN Health",0
+"2014-07-07","CNN Health",4
+"2014-07-08","CNN Health",5
+"2014-07-09","CNN Health",5
+"2014-07-10","CNN Health",5
+"2014-07-11","CNN Health",4
+"2014-07-12","CNN Health",2
+"2014-07-13","CNN Health",1
+"2014-07-14","CNN Health",6
+"2014-07-15","CNN Health",3
+"2014-07-16","CNN Health",5
+"2014-07-17","CNN Health",2
+"2014-07-18","CNN Health",4
+"2014-07-19","CNN Health",1
+"2014-07-20","CNN Health",0
+"2014-07-21","CNN Health",3
+"2014-07-22","CNN Health",9
+"2014-07-23","CNN Health",4
+"2014-07-24","CNN Health",8
+"2014-07-25","CNN Health",4
+"2014-07-26","CNN Health",1
+"2014-07-27","CNN Health",0
+"2014-07-28","CNN Health",4
+"2014-07-29","CNN Health",7
+"2014-07-30","CNN Health",3
+"2014-07-31","CNN Health",6
+"2014-08-01","CNN Health",9
+"2014-08-02","CNN Health",0
+"2014-08-03","CNN Health",0
+"2014-08-04","CNN Health",5
+"2014-08-05","CNN Health",7
+"2014-08-06","CNN Health",7
+"2014-08-07","CNN Health",9
+"2014-08-08","CNN Health",6
+"2014-08-09","CNN Health",0
+"2014-08-10","CNN Health",1
+"2014-08-11","CNN Health",6
+"2014-08-12","CNN Health",6
+"2014-08-13","CNN Health",20
+"2014-08-14","CNN Health",5
+"2014-08-15","CNN Health",5
+"2014-08-16","CNN Health",0
+"2014-08-17","CNN Health",0
+"2014-08-18","CNN Health",7
+"2014-08-19","CNN Health",4
+"2014-08-20","CNN Health",4
+"2014-08-21","CNN Health",9
+"2014-08-22","CNN Health",5
+"2014-08-23","CNN Health",0
+"2014-08-24","CNN Health",0
+"2014-08-25","CNN Health",3
+"2014-08-26","CNN Health",5
+"2014-08-27","CNN Health",3
+"2014-08-28","CNN Health",4
+"2014-08-29","CNN Health",4
+"2014-08-30","CNN Health",0
+"2014-08-31","CNN Health",0
+"2014-09-01","CNN Health",7
+"2014-09-02","CNN Health",6
+"2014-09-03","CNN Health",5
+"2014-09-04","CNN Health",5
+"2014-09-05","CNN Health",2
+"2014-09-06","CNN Health",2
+"2014-09-07","CNN Health",2
+"2014-09-08","CNN Health",6
+"2014-09-09","CNN Health",6
+"2014-09-10","CNN Health",6
+"2014-09-11","CNN Health",4
+"2014-09-12","CNN Health",8
+"2014-09-13","CNN Health",0
+"2014-09-14","CNN Health",0
+"2014-09-15","CNN Health",4
+"2014-09-16","CNN Health",5
+"2014-09-17","CNN Health",4
+"2014-09-18","CNN Health",6
+"2014-09-19","CNN Health",4
+"2014-09-20","CNN Health",2
+"2014-09-21","CNN Health",0
+"2014-09-22","CNN Health",7
+"2014-09-23","CNN Health",8
+"2014-09-24","CNN Health",4
+"2014-09-25","CNN Health",5
+"2014-09-26","CNN Health",3
+"2014-09-27","CNN Health",0
+"2014-09-28","CNN Health",0
+"2014-09-29","CNN Health",5
+"2014-09-30","CNN Health",6
+"2014-10-01","CNN Health",32
+"2014-10-02","CNN Health",22
+"2014-10-03","CNN Health",5
+"2014-10-04","CNN Health",0
+"2014-10-05","CNN Health",0
+"2014-10-06","CNN Health",2
+"2014-10-07","CNN Health",2
+"2014-10-08","CNN Health",1
+"2014-10-09","CNN Health",1
+"2014-10-10","CNN Health",1
+"2014-10-11","CNN Health",0
+"2014-10-12","CNN Health",0
+"2014-10-13","CNN Health",3
+"2014-10-14","CNN Health",1
+"2014-10-15","CNN Health",5
+"2014-10-16","CNN Health",5
+"2014-10-17","CNN Health",2
+"2014-10-18","CNN Health",0
+"2014-10-19","CNN Health",0
+"2014-10-20","CNN Health",2
+"2014-10-21","CNN Health",2
+"2014-10-22","CNN Health",3
+"2014-10-23","CNN Health",5
+"2014-10-24","CNN Health",0
+"2014-10-25","CNN Health",1
+"2014-10-26","CNN Health",0
+"2014-10-27","CNN Health",2
+"2014-10-28","CNN Health",4
+"2014-10-29","CNN Health",18
+"2014-10-30","CNN Health",2
+"2014-10-31","CNN Health",1
+"2014-11-01","CNN Health",0
+"2014-11-02","CNN Health",0
+"2014-11-03","CNN Health",3
+"2014-11-04","CNN Health",6
+"2014-11-05","CNN Health",3
+"2014-11-06","CNN Health",3
+"2014-11-07","CNN Health",1
+"2014-11-08","CNN Health",0
+"2014-11-09","CNN Health",0
+"2014-11-10","CNN Health",0
+"2014-11-11","CNN Health",1
+"2014-11-12","CNN Health",0
+"2014-11-13","CNN Health",1
+"2014-11-14","CNN Health",2
+"2014-11-15","CNN Health",0
+"2014-11-16","CNN Health",0
+"2014-11-17","CNN Health",0
+"2014-11-18","CNN Health",0
+"2014-11-19","CNN Health",0
+"2014-11-20","CNN Health",0
+"2014-11-21","CNN Health",0
+"2014-11-22","CNN Health",0
+"2014-11-23","CNN Health",0
+"2014-11-24","CNN Health",0
+"2014-11-25","CNN Health",0
+"2014-11-26","CNN Health",0
+"2014-11-27","CNN Health",0
+"2014-11-28","CNN Health",0
+"2014-11-29","CNN Health",0
+"2014-11-30","CNN Health",0
+"2014-12-01","CNN Health",1
+"2014-12-02","CNN Health",1
+"2014-12-03","CNN Health",1
+"2014-12-04","CNN Health",2
+"2014-12-05","CNN Health",0
+"2014-12-06","CNN Health",0
+"2014-12-07","CNN Health",0
+"2014-12-08","CNN Health",0
+"2014-12-09","CNN Health",1
+"2014-12-10","CNN Health",1
+"2014-12-11","CNN Health",2
+"2014-12-12","CNN Health",1
+"2014-12-13","CNN Health",0
+"2014-12-14","CNN Health",0
+"2014-12-15","CNN Health",2
+"2014-12-16","CNN Health",1
+"2014-12-17","CNN Health",3
+"2014-12-18","CNN Health",0
+"2014-12-19","CNN Health",2
+"2014-12-20","CNN Health",0
+"2014-12-21","CNN Health",0
+"2014-12-22","CNN Health",0
+"2014-12-23","CNN Health",0
+"2014-12-24","CNN Health",0
+"2014-12-25","CNN Health",0
+"2014-12-26","CNN Health",0
+"2014-12-27","CNN Health",0
+"2014-12-28","CNN Health",0
+"2014-12-29","CNN Health",0
+"2014-12-30","CNN Health",0
+"2014-12-31","CNN Health",0
+"2014-01-01","GDN Health",0
+"2014-01-02","GDN Health",0
+"2014-01-03","GDN Health",0
+"2014-01-04","GDN Health",0
+"2014-01-05","GDN Health",0
+"2014-01-06","GDN Health",0
+"2014-01-07","GDN Health",0
+"2014-01-08","GDN Health",0
+"2014-01-09","GDN Health",0
+"2014-01-10","GDN Health",0
+"2014-01-11","GDN Health",0
+"2014-01-12","GDN Health",0
+"2014-01-13","GDN Health",0
+"2014-01-14","GDN Health",0
+"2014-01-15","GDN Health",0
+"2014-01-16","GDN Health",0
+"2014-01-17","GDN Health",0
+"2014-01-18","GDN Health",0
+"2014-01-19","GDN Health",0
+"2014-01-20","GDN Health",0
+"2014-01-21","GDN Health",0
+"2014-01-22","GDN Health",0
+"2014-01-23","GDN Health",0
+"2014-01-24","GDN Health",0
+"2014-01-25","GDN Health",0
+"2014-01-26","GDN Health",0
+"2014-01-27","GDN Health",0
+"2014-01-28","GDN Health",0
+"2014-01-29","GDN Health",0
+"2014-01-30","GDN Health",0
+"2014-01-31","GDN Health",0
+"2014-02-01","GDN Health",0
+"2014-02-02","GDN Health",0
+"2014-02-03","GDN Health",0
+"2014-02-04","GDN Health",0
+"2014-02-05","GDN Health",0
+"2014-02-06","GDN Health",0
+"2014-02-07","GDN Health",0
+"2014-02-08","GDN Health",0
+"2014-02-09","GDN Health",0
+"2014-02-10","GDN Health",0
+"2014-02-11","GDN Health",0
+"2014-02-12","GDN Health",0
+"2014-02-13","GDN Health",0
+"2014-02-14","GDN Health",0
+"2014-02-15","GDN Health",0
+"2014-02-16","GDN Health",0
+"2014-02-17","GDN Health",0
+"2014-02-18","GDN Health",0
+"2014-02-19","GDN Health",0
+"2014-02-20","GDN Health",0
+"2014-02-21","GDN Health",0
+"2014-02-22","GDN Health",0
+"2014-02-23","GDN Health",0
+"2014-02-24","GDN Health",0
+"2014-02-25","GDN Health",0
+"2014-02-26","GDN Health",0
+"2014-02-27","GDN Health",0
+"2014-02-28","GDN Health",0
+"2014-03-01","GDN Health",0
+"2014-03-02","GDN Health",0
+"2014-03-03","GDN Health",0
+"2014-03-04","GDN Health",0
+"2014-03-05","GDN Health",0
+"2014-03-06","GDN Health",0
+"2014-03-07","GDN Health",0
+"2014-03-08","GDN Health",0
+"2014-03-09","GDN Health",0
+"2014-03-10","GDN Health",0
+"2014-03-11","GDN Health",0
+"2014-03-12","GDN Health",0
+"2014-03-13","GDN Health",0
+"2014-03-14","GDN Health",0
+"2014-03-15","GDN Health",0
+"2014-03-16","GDN Health",0
+"2014-03-17","GDN Health",0
+"2014-03-18","GDN Health",0
+"2014-03-19","GDN Health",0
+"2014-03-20","GDN Health",0
+"2014-03-21","GDN Health",0
+"2014-03-22","GDN Health",0
+"2014-03-23","GDN Health",0
+"2014-03-24","GDN Health",0
+"2014-03-25","GDN Health",0
+"2014-03-26","GDN Health",0
+"2014-03-27","GDN Health",0
+"2014-03-28","GDN Health",0
+"2014-03-29","GDN Health",0
+"2014-03-30","GDN Health",0
+"2014-03-31","GDN Health",0
+"2014-04-01","GDN Health",0
+"2014-04-02","GDN Health",0
+"2014-04-03","GDN Health",0
+"2014-04-04","GDN Health",0
+"2014-04-05","GDN Health",0
+"2014-04-06","GDN Health",0
+"2014-04-07","GDN Health",0
+"2014-04-08","GDN Health",0
+"2014-04-09","GDN Health",0
+"2014-04-10","GDN Health",0
+"2014-04-11","GDN Health",0
+"2014-04-12","GDN Health",0
+"2014-04-13","GDN Health",0
+"2014-04-14","GDN Health",0
+"2014-04-15","GDN Health",0
+"2014-04-16","GDN Health",0
+"2014-04-17","GDN Health",0
+"2014-04-18","GDN Health",0
+"2014-04-19","GDN Health",0
+"2014-04-20","GDN Health",0
+"2014-04-21","GDN Health",0
+"2014-04-22","GDN Health",0
+"2014-04-23","GDN Health",0
+"2014-04-24","GDN Health",0
+"2014-04-25","GDN Health",0
+"2014-04-26","GDN Health",0
+"2014-04-27","GDN Health",0
+"2014-04-28","GDN Health",0
+"2014-04-29","GDN Health",0
+"2014-04-30","GDN Health",0
+"2014-05-01","GDN Health",0
+"2014-05-02","GDN Health",0
+"2014-05-03","GDN Health",0
+"2014-05-04","GDN Health",0
+"2014-05-05","GDN Health",0
+"2014-05-06","GDN Health",0
+"2014-05-07","GDN Health",0
+"2014-05-08","GDN Health",0
+"2014-05-09","GDN Health",0
+"2014-05-10","GDN Health",0
+"2014-05-11","GDN Health",0
+"2014-05-12","GDN Health",0
+"2014-05-13","GDN Health",0
+"2014-05-14","GDN Health",0
+"2014-05-15","GDN Health",0
+"2014-05-16","GDN Health",0
+"2014-05-17","GDN Health",0
+"2014-05-18","GDN Health",0
+"2014-05-19","GDN Health",0
+"2014-05-20","GDN Health",0
+"2014-05-21","GDN Health",0
+"2014-05-22","GDN Health",0
+"2014-05-23","GDN Health",0
+"2014-05-24","GDN Health",0
+"2014-05-25","GDN Health",0
+"2014-05-26","GDN Health",0
+"2014-05-27","GDN Health",0
+"2014-05-28","GDN Health",0
+"2014-05-29","GDN Health",0
+"2014-05-30","GDN Health",0
+"2014-05-31","GDN Health",0
+"2014-06-01","GDN Health",0
+"2014-06-02","GDN Health",0
+"2014-06-03","GDN Health",0
+"2014-06-04","GDN Health",0
+"2014-06-05","GDN Health",0
+"2014-06-06","GDN Health",0
+"2014-06-07","GDN Health",0
+"2014-06-08","GDN Health",0
+"2014-06-09","GDN Health",0
+"2014-06-10","GDN Health",0
+"2014-06-11","GDN Health",0
+"2014-06-12","GDN Health",0
+"2014-06-13","GDN Health",0
+"2014-06-14","GDN Health",0
+"2014-06-15","GDN Health",0
+"2014-06-16","GDN Health",0
+"2014-06-17","GDN Health",0
+"2014-06-18","GDN Health",0
+"2014-06-19","GDN Health",0
+"2014-06-20","GDN Health",0
+"2014-06-21","GDN Health",0
+"2014-06-22","GDN Health",0
+"2014-06-23","GDN Health",0
+"2014-06-24","GDN Health",0
+"2014-06-25","GDN Health",0
+"2014-06-26","GDN Health",0
+"2014-06-27","GDN Health",0
+"2014-06-28","GDN Health",0
+"2014-06-29","GDN Health",0
+"2014-06-30","GDN Health",0
+"2014-07-01","GDN Health",0
+"2014-07-02","GDN Health",0
+"2014-07-03","GDN Health",0
+"2014-07-04","GDN Health",0
+"2014-07-05","GDN Health",0
+"2014-07-06","GDN Health",0
+"2014-07-07","GDN Health",0
+"2014-07-08","GDN Health",0
+"2014-07-09","GDN Health",0
+"2014-07-10","GDN Health",0
+"2014-07-11","GDN Health",0
+"2014-07-12","GDN Health",0
+"2014-07-13","GDN Health",0
+"2014-07-14","GDN Health",0
+"2014-07-15","GDN Health",0
+"2014-07-16","GDN Health",0
+"2014-07-17","GDN Health",0
+"2014-07-18","GDN Health",0
+"2014-07-19","GDN Health",0
+"2014-07-20","GDN Health",0
+"2014-07-21","GDN Health",0
+"2014-07-22","GDN Health",0
+"2014-07-23","GDN Health",0
+"2014-07-24","GDN Health",0
+"2014-07-25","GDN Health",0
+"2014-07-26","GDN Health",0
+"2014-07-27","GDN Health",0
+"2014-07-28","GDN Health",0
+"2014-07-29","GDN Health",0
+"2014-07-30","GDN Health",0
+"2014-07-31","GDN Health",0
+"2014-08-01","GDN Health",0
+"2014-08-02","GDN Health",0
+"2014-08-03","GDN Health",0
+"2014-08-04","GDN Health",0
+"2014-08-05","GDN Health",0
+"2014-08-06","GDN Health",0
+"2014-08-07","GDN Health",0
+"2014-08-08","GDN Health",0
+"2014-08-09","GDN Health",0
+"2014-08-10","GDN Health",0
+"2014-08-11","GDN Health",0
+"2014-08-12","GDN Health",0
+"2014-08-13","GDN Health",0
+"2014-08-14","GDN Health",0
+"2014-08-15","GDN Health",0
+"2014-08-16","GDN Health",0
+"2014-08-17","GDN Health",0
+"2014-08-18","GDN Health",0
+"2014-08-19","GDN Health",0
+"2014-08-20","GDN Health",0
+"2014-08-21","GDN Health",0
+"2014-08-22","GDN Health",0
+"2014-08-23","GDN Health",0
+"2014-08-24","GDN Health",0
+"2014-08-25","GDN Health",0
+"2014-08-26","GDN Health",0
+"2014-08-27","GDN Health",0
+"2014-08-28","GDN Health",0
+"2014-08-29","GDN Health",0
+"2014-08-30","GDN Health",0
+"2014-08-31","GDN Health",0
+"2014-09-01","GDN Health",0
+"2014-09-02","GDN Health",0
+"2014-09-03","GDN Health",0
+"2014-09-04","GDN Health",0
+"2014-09-05","GDN Health",0
+"2014-09-06","GDN Health",0
+"2014-09-07","GDN Health",0
+"2014-09-08","GDN Health",0
+"2014-09-09","GDN Health",0
+"2014-09-10","GDN Health",0
+"2014-09-11","GDN Health",0
+"2014-09-12","GDN Health",0
+"2014-09-13","GDN Health",0
+"2014-09-14","GDN Health",0
+"2014-09-15","GDN Health",0
+"2014-09-16","GDN Health",0
+"2014-09-17","GDN Health",0
+"2014-09-18","GDN Health",0
+"2014-09-19","GDN Health",0
+"2014-09-20","GDN Health",0
+"2014-09-21","GDN Health",0
+"2014-09-22","GDN Health",0
+"2014-09-23","GDN Health",0
+"2014-09-24","GDN Health",0
+"2014-09-25","GDN Health",0
+"2014-09-26","GDN Health",0
+"2014-09-27","GDN Health",0
+"2014-09-28","GDN Health",0
+"2014-09-29","GDN Health",0
+"2014-09-30","GDN Health",0
+"2014-10-01","GDN Health",0
+"2014-10-02","GDN Health",0
+"2014-10-03","GDN Health",0
+"2014-10-04","GDN Health",0
+"2014-10-05","GDN Health",0
+"2014-10-06","GDN Health",0
+"2014-10-07","GDN Health",0
+"2014-10-08","GDN Health",0
+"2014-10-09","GDN Health",0
+"2014-10-10","GDN Health",0
+"2014-10-11","GDN Health",0
+"2014-10-12","GDN Health",0
+"2014-10-13","GDN Health",0
+"2014-10-14","GDN Health",0
+"2014-10-15","GDN Health",0
+"2014-10-16","GDN Health",0
+"2014-10-17","GDN Health",0
+"2014-10-18","GDN Health",11
+"2014-10-19","GDN Health",9
+"2014-10-20","GDN Health",14
+"2014-10-21","GDN Health",28
+"2014-10-22","GDN Health",19
+"2014-10-23","GDN Health",12
+"2014-10-24","GDN Health",14
+"2014-10-25","GDN Health",10
+"2014-10-26","GDN Health",9
+"2014-10-27","GDN Health",17
+"2014-10-28","GDN Health",14
+"2014-10-29","GDN Health",21
+"2014-10-30","GDN Health",22
+"2014-10-31","GDN Health",14
+"2014-11-01","GDN Health",12
+"2014-11-02","GDN Health",8
+"2014-11-03","GDN Health",16
+"2014-11-04","GDN Health",14
+"2014-11-05","GDN Health",7
+"2014-11-06","GDN Health",12
+"2014-11-07","GDN Health",13
+"2014-11-08","GDN Health",12
+"2014-11-09","GDN Health",7
+"2014-11-10","GDN Health",17
+"2014-11-11","GDN Health",21
+"2014-11-12","GDN Health",26
+"2014-11-13","GDN Health",15
+"2014-11-14","GDN Health",22
+"2014-11-15","GDN Health",9
+"2014-11-16","GDN Health",8
+"2014-11-17","GDN Health",25
+"2014-11-18","GDN Health",24
+"2014-11-19","GDN Health",14
+"2014-11-20","GDN Health",14
+"2014-11-21","GDN Health",28
+"2014-11-22","GDN Health",11
+"2014-11-23","GDN Health",11
+"2014-11-24","GDN Health",16
+"2014-11-25","GDN Health",18
+"2014-11-26","GDN Health",10
+"2014-11-27","GDN Health",28
+"2014-11-28","GDN Health",19
+"2014-11-29","GDN Health",11
+"2014-11-30","GDN Health",8
+"2014-12-01","GDN Health",22
+"2014-12-02","GDN Health",53
+"2014-12-03","GDN Health",21
+"2014-12-04","GDN Health",14
+"2014-12-05","GDN Health",19
+"2014-12-06","GDN Health",14
+"2014-12-07","GDN Health",9
+"2014-12-08","GDN Health",18
+"2014-12-09","GDN Health",19
+"2014-12-10","GDN Health",18
+"2014-12-11","GDN Health",15
+"2014-12-12","GDN Health",19
+"2014-12-13","GDN Health",7
+"2014-12-14","GDN Health",12
+"2014-12-15","GDN Health",28
+"2014-12-16","GDN Health",50
+"2014-12-17","GDN Health",18
+"2014-12-18","GDN Health",30
+"2014-12-19","GDN Health",18
+"2014-12-20","GDN Health",9
+"2014-12-21","GDN Health",10
+"2014-12-22","GDN Health",29
+"2014-12-23","GDN Health",16
+"2014-12-24","GDN Health",7
+"2014-12-25","GDN Health",5
+"2014-12-26","GDN Health",5
+"2014-12-27","GDN Health",5
+"2014-12-28","GDN Health",5
+"2014-12-29","GDN Health",25
+"2014-12-30","GDN Health",26
+"2014-12-31","GDN Health",13
+"2014-01-01","Good Health",0
+"2014-01-02","Good Health",0
+"2014-01-03","Good Health",0
+"2014-01-04","Good Health",0
+"2014-01-05","Good Health",0
+"2014-01-06","Good Health",0
+"2014-01-07","Good Health",0
+"2014-01-08","Good Health",0
+"2014-01-09","Good Health",0
+"2014-01-10","Good Health",0
+"2014-01-11","Good Health",0
+"2014-01-12","Good Health",0
+"2014-01-13","Good Health",0
+"2014-01-14","Good Health",0
+"2014-01-15","Good Health",0
+"2014-01-16","Good Health",0
+"2014-01-17","Good Health",0
+"2014-01-18","Good Health",0
+"2014-01-19","Good Health",0
+"2014-01-20","Good Health",0
+"2014-01-21","Good Health",0
+"2014-01-22","Good Health",0
+"2014-01-23","Good Health",0
+"2014-01-24","Good Health",0
+"2014-01-25","Good Health",0
+"2014-01-26","Good Health",0
+"2014-01-27","Good Health",0
+"2014-01-28","Good Health",0
+"2014-01-29","Good Health",0
+"2014-01-30","Good Health",0
+"2014-01-31","Good Health",0
+"2014-02-01","Good Health",0
+"2014-02-02","Good Health",0
+"2014-02-03","Good Health",0
+"2014-02-04","Good Health",0
+"2014-02-05","Good Health",0
+"2014-02-06","Good Health",0
+"2014-02-07","Good Health",0
+"2014-02-08","Good Health",0
+"2014-02-09","Good Health",0
+"2014-02-10","Good Health",0
+"2014-02-11","Good Health",0
+"2014-02-12","Good Health",0
+"2014-02-13","Good Health",0
+"2014-02-14","Good Health",0
+"2014-02-15","Good Health",0
+"2014-02-16","Good Health",0
+"2014-02-17","Good Health",0
+"2014-02-18","Good Health",0
+"2014-02-19","Good Health",0
+"2014-02-20","Good Health",0
+"2014-02-21","Good Health",0
+"2014-02-22","Good Health",0
+"2014-02-23","Good Health",0
+"2014-02-24","Good Health",0
+"2014-02-25","Good Health",0
+"2014-02-26","Good Health",0
+"2014-02-27","Good Health",0
+"2014-02-28","Good Health",0
+"2014-03-01","Good Health",0
+"2014-03-02","Good Health",0
+"2014-03-03","Good Health",0
+"2014-03-04","Good Health",0
+"2014-03-05","Good Health",0
+"2014-03-06","Good Health",0
+"2014-03-07","Good Health",0
+"2014-03-08","Good Health",0
+"2014-03-09","Good Health",0
+"2014-03-10","Good Health",0
+"2014-03-11","Good Health",0
+"2014-03-12","Good Health",0
+"2014-03-13","Good Health",0
+"2014-03-14","Good Health",0
+"2014-03-15","Good Health",0
+"2014-03-16","Good Health",0
+"2014-03-17","Good Health",0
+"2014-03-18","Good Health",0
+"2014-03-19","Good Health",0
+"2014-03-20","Good Health",0
+"2014-03-21","Good Health",0
+"2014-03-22","Good Health",0
+"2014-03-23","Good Health",0
+"2014-03-24","Good Health",0
+"2014-03-25","Good Health",0
+"2014-03-26","Good Health",0
+"2014-03-27","Good Health",0
+"2014-03-28","Good Health",0
+"2014-03-29","Good Health",0
+"2014-03-30","Good Health",0
+"2014-03-31","Good Health",0
+"2014-04-01","Good Health",0
+"2014-04-02","Good Health",0
+"2014-04-03","Good Health",0
+"2014-04-04","Good Health",0
+"2014-04-05","Good Health",0
+"2014-04-06","Good Health",0
+"2014-04-07","Good Health",0
+"2014-04-08","Good Health",0
+"2014-04-09","Good Health",0
+"2014-04-10","Good Health",0
+"2014-04-11","Good Health",0
+"2014-04-12","Good Health",0
+"2014-04-13","Good Health",0
+"2014-04-14","Good Health",0
+"2014-04-15","Good Health",0
+"2014-04-16","Good Health",0
+"2014-04-17","Good Health",0
+"2014-04-18","Good Health",0
+"2014-04-19","Good Health",0
+"2014-04-20","Good Health",0
+"2014-04-21","Good Health",0
+"2014-04-22","Good Health",0
+"2014-04-23","Good Health",0
+"2014-04-24","Good Health",0
+"2014-04-25","Good Health",0
+"2014-04-26","Good Health",0
+"2014-04-27","Good Health",0
+"2014-04-28","Good Health",0
+"2014-04-29","Good Health",0
+"2014-04-30","Good Health",0
+"2014-05-01","Good Health",0
+"2014-05-02","Good Health",0
+"2014-05-03","Good Health",0
+"2014-05-04","Good Health",0
+"2014-05-05","Good Health",0
+"2014-05-06","Good Health",0
+"2014-05-07","Good Health",0
+"2014-05-08","Good Health",0
+"2014-05-09","Good Health",0
+"2014-05-10","Good Health",0
+"2014-05-11","Good Health",0
+"2014-05-12","Good Health",0
+"2014-05-13","Good Health",0
+"2014-05-14","Good Health",0
+"2014-05-15","Good Health",0
+"2014-05-16","Good Health",0
+"2014-05-17","Good Health",0
+"2014-05-18","Good Health",0
+"2014-05-19","Good Health",0
+"2014-05-20","Good Health",0
+"2014-05-21","Good Health",0
+"2014-05-22","Good Health",0
+"2014-05-23","Good Health",0
+"2014-05-24","Good Health",0
+"2014-05-25","Good Health",0
+"2014-05-26","Good Health",0
+"2014-05-27","Good Health",0
+"2014-05-28","Good Health",0
+"2014-05-29","Good Health",0
+"2014-05-30","Good Health",0
+"2014-05-31","Good Health",0
+"2014-06-01","Good Health",0
+"2014-06-02","Good Health",0
+"2014-06-03","Good Health",0
+"2014-06-04","Good Health",0
+"2014-06-05","Good Health",0
+"2014-06-06","Good Health",0
+"2014-06-07","Good Health",0
+"2014-06-08","Good Health",0
+"2014-06-09","Good Health",0
+"2014-06-10","Good Health",0
+"2014-06-11","Good Health",0
+"2014-06-12","Good Health",0
+"2014-06-13","Good Health",0
+"2014-06-14","Good Health",0
+"2014-06-15","Good Health",0
+"2014-06-16","Good Health",0
+"2014-06-17","Good Health",0
+"2014-06-18","Good Health",0
+"2014-06-19","Good Health",0
+"2014-06-20","Good Health",0
+"2014-06-21","Good Health",0
+"2014-06-22","Good Health",0
+"2014-06-23","Good Health",0
+"2014-06-24","Good Health",0
+"2014-06-25","Good Health",0
+"2014-06-26","Good Health",0
+"2014-06-27","Good Health",0
+"2014-06-28","Good Health",0
+"2014-06-29","Good Health",0
+"2014-06-30","Good Health",0
+"2014-07-01","Good Health",0
+"2014-07-02","Good Health",0
+"2014-07-03","Good Health",0
+"2014-07-04","Good Health",0
+"2014-07-05","Good Health",0
+"2014-07-06","Good Health",0
+"2014-07-07","Good Health",0
+"2014-07-08","Good Health",0
+"2014-07-09","Good Health",0
+"2014-07-10","Good Health",0
+"2014-07-11","Good Health",0
+"2014-07-12","Good Health",0
+"2014-07-13","Good Health",0
+"2014-07-14","Good Health",0
+"2014-07-15","Good Health",0
+"2014-07-16","Good Health",0
+"2014-07-17","Good Health",0
+"2014-07-18","Good Health",0
+"2014-07-19","Good Health",0
+"2014-07-20","Good Health",0
+"2014-07-21","Good Health",0
+"2014-07-22","Good Health",0
+"2014-07-23","Good Health",0
+"2014-07-24","Good Health",0
+"2014-07-25","Good Health",0
+"2014-07-26","Good Health",0
+"2014-07-27","Good Health",0
+"2014-07-28","Good Health",0
+"2014-07-29","Good Health",0
+"2014-07-30","Good Health",0
+"2014-07-31","Good Health",0
+"2014-08-01","Good Health",0
+"2014-08-02","Good Health",0
+"2014-08-03","Good Health",0
+"2014-08-04","Good Health",0
+"2014-08-05","Good Health",0
+"2014-08-06","Good Health",0
+"2014-08-07","Good Health",0
+"2014-08-08","Good Health",0
+"2014-08-09","Good Health",0
+"2014-08-10","Good Health",0
+"2014-08-11","Good Health",0
+"2014-08-12","Good Health",0
+"2014-08-13","Good Health",0
+"2014-08-14","Good Health",0
+"2014-08-15","Good Health",0
+"2014-08-16","Good Health",0
+"2014-08-17","Good Health",0
+"2014-08-18","Good Health",0
+"2014-08-19","Good Health",0
+"2014-08-20","Good Health",0
+"2014-08-21","Good Health",0
+"2014-08-22","Good Health",0
+"2014-08-23","Good Health",0
+"2014-08-24","Good Health",0
+"2014-08-25","Good Health",0
+"2014-08-26","Good Health",0
+"2014-08-27","Good Health",0
+"2014-08-28","Good Health",0
+"2014-08-29","Good Health",0
+"2014-08-30","Good Health",0
+"2014-08-31","Good Health",0
+"2014-09-01","Good Health",0
+"2014-09-02","Good Health",0
+"2014-09-03","Good Health",0
+"2014-09-04","Good Health",0
+"2014-09-05","Good Health",0
+"2014-09-06","Good Health",0
+"2014-09-07","Good Health",0
+"2014-09-08","Good Health",0
+"2014-09-09","Good Health",0
+"2014-09-10","Good Health",0
+"2014-09-11","Good Health",0
+"2014-09-12","Good Health",0
+"2014-09-13","Good Health",0
+"2014-09-14","Good Health",0
+"2014-09-15","Good Health",0
+"2014-09-16","Good Health",0
+"2014-09-17","Good Health",0
+"2014-09-18","Good Health",0
+"2014-09-19","Good Health",0
+"2014-09-20","Good Health",0
+"2014-09-21","Good Health",0
+"2014-09-22","Good Health",0
+"2014-09-23","Good Health",0
+"2014-09-24","Good Health",0
+"2014-09-25","Good Health",0
+"2014-09-26","Good Health",0
+"2014-09-27","Good Health",0
+"2014-09-28","Good Health",0
+"2014-09-29","Good Health",0
+"2014-09-30","Good Health",0
+"2014-10-01","Good Health",0
+"2014-10-02","Good Health",0
+"2014-10-03","Good Health",0
+"2014-10-04","Good Health",0
+"2014-10-05","Good Health",0
+"2014-10-06","Good Health",0
+"2014-10-07","Good Health",0
+"2014-10-08","Good Health",0
+"2014-10-09","Good Health",0
+"2014-10-10","Good Health",0
+"2014-10-11","Good Health",0
+"2014-10-12","Good Health",0
+"2014-10-13","Good Health",0
+"2014-10-14","Good Health",0
+"2014-10-15","Good Health",0
+"2014-10-16","Good Health",0
+"2014-10-17","Good Health",0
+"2014-10-18","Good Health",0
+"2014-10-19","Good Health",0
+"2014-10-20","Good Health",0
+"2014-10-21","Good Health",0
+"2014-10-22","Good Health",0
+"2014-10-23","Good Health",0
+"2014-10-24","Good Health",0
+"2014-10-25","Good Health",0
+"2014-10-26","Good Health",0
+"2014-10-27","Good Health",0
+"2014-10-28","Good Health",0
+"2014-10-29","Good Health",0
+"2014-10-30","Good Health",0
+"2014-10-31","Good Health",17
+"2014-11-01","Good Health",12
+"2014-11-02","Good Health",12
+"2014-11-03","Good Health",16
+"2014-11-04","Good Health",22
+"2014-11-05","Good Health",18
+"2014-11-06","Good Health",86
+"2014-11-07","Good Health",24
+"2014-11-08","Good Health",13
+"2014-11-09","Good Health",12
+"2014-11-10","Good Health",15
+"2014-11-11","Good Health",19
+"2014-11-12","Good Health",33
+"2014-11-13","Good Health",20
+"2014-11-14","Good Health",21
+"2014-11-15","Good Health",12
+"2014-11-16","Good Health",12
+"2014-11-17","Good Health",18
+"2014-11-18","Good Health",19
+"2014-11-19","Good Health",16
+"2014-11-20","Good Health",109
+"2014-11-21","Good Health",20
+"2014-11-22","Good Health",14
+"2014-11-23","Good Health",12
+"2014-11-24","Good Health",14
+"2014-11-25","Good Health",14
+"2014-11-26","Good Health",16
+"2014-11-27","Good Health",12
+"2014-11-28","Good Health",12
+"2014-11-29","Good Health",12
+"2014-11-30","Good Health",12
+"2014-12-01","Good Health",22
+"2014-12-02","Good Health",23
+"2014-12-03","Good Health",18
+"2014-12-04","Good Health",130
+"2014-12-05","Good Health",17
+"2014-12-06","Good Health",12
+"2014-12-07","Good Health",12
+"2014-12-08","Good Health",20
+"2014-12-09","Good Health",21
+"2014-12-10","Good Health",42
+"2014-12-11","Good Health",16
+"2014-12-12","Good Health",22
+"2014-12-13","Good Health",18
+"2014-12-14","Good Health",13
+"2014-12-15","Good Health",16
+"2014-12-16","Good Health",23
+"2014-12-17","Good Health",21
+"2014-12-18","Good Health",105
+"2014-12-19","Good Health",24
+"2014-12-20","Good Health",16
+"2014-12-21","Good Health",13
+"2014-12-22","Good Health",20
+"2014-12-23","Good Health",22
+"2014-12-24","Good Health",15
+"2014-12-25","Good Health",14
+"2014-12-26","Good Health",14
+"2014-12-27","Good Health",14
+"2014-12-28","Good Health",13
+"2014-12-29","Good Health",20
+"2014-12-30","Good Health",19
+"2014-12-31","Good Health",16
+"2014-01-01","Kaiser Health News",1
+"2014-01-02","Kaiser Health News",9
+"2014-01-03","Kaiser Health News",6
+"2014-01-04","Kaiser Health News",0
+"2014-01-05","Kaiser Health News",0
+"2014-01-06","Kaiser Health News",7
+"2014-01-07","Kaiser Health News",5
+"2014-01-08","Kaiser Health News",5
+"2014-01-09","Kaiser Health News",5
+"2014-01-10","Kaiser Health News",6
+"2014-01-11","Kaiser Health News",0
+"2014-01-12","Kaiser Health News",0
+"2014-01-13","Kaiser Health News",6
+"2014-01-14","Kaiser Health News",6
+"2014-01-15","Kaiser Health News",6
+"2014-01-16","Kaiser Health News",7
+"2014-01-17","Kaiser Health News",4
+"2014-01-18","Kaiser Health News",0
+"2014-01-19","Kaiser Health News",0
+"2014-01-20","Kaiser Health News",1
+"2014-01-21","Kaiser Health News",5
+"2014-01-22","Kaiser Health News",6
+"2014-01-23","Kaiser Health News",3
+"2014-01-24","Kaiser Health News",2
+"2014-01-25","Kaiser Health News",0
+"2014-01-26","Kaiser Health News",0
+"2014-01-27","Kaiser Health News",5
+"2014-01-28","Kaiser Health News",3
+"2014-01-29","Kaiser Health News",6
+"2014-01-30","Kaiser Health News",6
+"2014-01-31","Kaiser Health News",5
+"2014-02-01","Kaiser Health News",0
+"2014-02-02","Kaiser Health News",0
+"2014-02-03","Kaiser Health News",7
+"2014-02-04","Kaiser Health News",6
+"2014-02-05","Kaiser Health News",5
+"2014-02-06","Kaiser Health News",5
+"2014-02-07","Kaiser Health News",3
+"2014-02-08","Kaiser Health News",0
+"2014-02-09","Kaiser Health News",0
+"2014-02-10","Kaiser Health News",4
+"2014-02-11","Kaiser Health News",7
+"2014-02-12","Kaiser Health News",4
+"2014-02-13","Kaiser Health News",8
+"2014-02-14","Kaiser Health News",4
+"2014-02-15","Kaiser Health News",0
+"2014-02-16","Kaiser Health News",0
+"2014-02-17","Kaiser Health News",0
+"2014-02-18","Kaiser Health News",6
+"2014-02-19","Kaiser Health News",3
+"2014-02-20","Kaiser Health News",3
+"2014-02-21","Kaiser Health News",3
+"2014-02-22","Kaiser Health News",0
+"2014-02-23","Kaiser Health News",0
+"2014-02-24","Kaiser Health News",5
+"2014-02-25","Kaiser Health News",3
+"2014-02-26","Kaiser Health News",5
+"2014-02-27","Kaiser Health News",3
+"2014-02-28","Kaiser Health News",3
+"2014-03-01","Kaiser Health News",0
+"2014-03-02","Kaiser Health News",0
+"2014-03-03","Kaiser Health News",4
+"2014-03-04","Kaiser Health News",4
+"2014-03-05","Kaiser Health News",4
+"2014-03-06","Kaiser Health News",4
+"2014-03-07","Kaiser Health News",4
+"2014-03-08","Kaiser Health News",0
+"2014-03-09","Kaiser Health News",0
+"2014-03-10","Kaiser Health News",5
+"2014-03-11","Kaiser Health News",5
+"2014-03-12","Kaiser Health News",7
+"2014-03-13","Kaiser Health News",5
+"2014-03-14","Kaiser Health News",6
+"2014-03-15","Kaiser Health News",0
+"2014-03-16","Kaiser Health News",0
+"2014-03-17","Kaiser Health News",5
+"2014-03-18","Kaiser Health News",4
+"2014-03-19","Kaiser Health News",4
+"2014-03-20","Kaiser Health News",6
+"2014-03-21","Kaiser Health News",0
+"2014-03-22","Kaiser Health News",0
+"2014-03-23","Kaiser Health News",0
+"2014-03-24","Kaiser Health News",3
+"2014-03-25","Kaiser Health News",4
+"2014-03-26","Kaiser Health News",3
+"2014-03-27","Kaiser Health News",5
+"2014-03-28","Kaiser Health News",6
+"2014-03-29","Kaiser Health News",1
+"2014-03-30","Kaiser Health News",0
+"2014-03-31","Kaiser Health News",2
+"2014-04-01","Kaiser Health News",4
+"2014-04-02","Kaiser Health News",2
+"2014-04-03","Kaiser Health News",2
+"2014-04-04","Kaiser Health News",4
+"2014-04-05","Kaiser Health News",0
+"2014-04-06","Kaiser Health News",0
+"2014-04-07","Kaiser Health News",6
+"2014-04-08","Kaiser Health News",7
+"2014-04-09","Kaiser Health News",6
+"2014-04-10","Kaiser Health News",8
+"2014-04-11","Kaiser Health News",5
+"2014-04-12","Kaiser Health News",0
+"2014-04-13","Kaiser Health News",0
+"2014-04-14","Kaiser Health News",6
+"2014-04-15","Kaiser Health News",8
+"2014-04-16","Kaiser Health News",5
+"2014-04-17","Kaiser Health News",5
+"2014-04-18","Kaiser Health News",3
+"2014-04-19","Kaiser Health News",0
+"2014-04-20","Kaiser Health News",0
+"2014-04-21","Kaiser Health News",6
+"2014-04-22","Kaiser Health News",7
+"2014-04-23","Kaiser Health News",4
+"2014-04-24","Kaiser Health News",5
+"2014-04-25","Kaiser Health News",5
+"2014-04-26","Kaiser Health News",0
+"2014-04-27","Kaiser Health News",0
+"2014-04-28","Kaiser Health News",6
+"2014-04-29","Kaiser Health News",6
+"2014-04-30","Kaiser Health News",4
+"2014-05-01","Kaiser Health News",6
+"2014-05-02","Kaiser Health News",4
+"2014-05-03","Kaiser Health News",0
+"2014-05-04","Kaiser Health News",0
+"2014-05-05","Kaiser Health News",6
+"2014-05-06","Kaiser Health News",9
+"2014-05-07","Kaiser Health News",5
+"2014-05-08","Kaiser Health News",5
+"2014-05-09","Kaiser Health News",2
+"2014-05-10","Kaiser Health News",0
+"2014-05-11","Kaiser Health News",0
+"2014-05-12","Kaiser Health News",7
+"2014-05-13","Kaiser Health News",5
+"2014-05-14","Kaiser Health News",8
+"2014-05-15","Kaiser Health News",6
+"2014-05-16","Kaiser Health News",7
+"2014-05-17","Kaiser Health News",0
+"2014-05-18","Kaiser Health News",0
+"2014-05-19","Kaiser Health News",5
+"2014-05-20","Kaiser Health News",7
+"2014-05-21","Kaiser Health News",4
+"2014-05-22","Kaiser Health News",6
+"2014-05-23","Kaiser Health News",3
+"2014-05-24","Kaiser Health News",0
+"2014-05-25","Kaiser Health News",0
+"2014-05-26","Kaiser Health News",0
+"2014-05-27","Kaiser Health News",3
+"2014-05-28","Kaiser Health News",4
+"2014-05-29","Kaiser Health News",6
+"2014-05-30","Kaiser Health News",9
+"2014-05-31","Kaiser Health News",0
+"2014-06-01","Kaiser Health News",0
+"2014-06-02","Kaiser Health News",7
+"2014-06-03","Kaiser Health News",9
+"2014-06-04","Kaiser Health News",7
+"2014-06-05","Kaiser Health News",8
+"2014-06-06","Kaiser Health News",5
+"2014-06-07","Kaiser Health News",0
+"2014-06-08","Kaiser Health News",0
+"2014-06-09","Kaiser Health News",4
+"2014-06-10","Kaiser Health News",5
+"2014-06-11","Kaiser Health News",7
+"2014-06-12","Kaiser Health News",7
+"2014-06-13","Kaiser Health News",6
+"2014-06-14","Kaiser Health News",0
+"2014-06-15","Kaiser Health News",0
+"2014-06-16","Kaiser Health News",6
+"2014-06-17","Kaiser Health News",4
+"2014-06-18","Kaiser Health News",4
+"2014-06-19","Kaiser Health News",5
+"2014-06-20","Kaiser Health News",6
+"2014-06-21","Kaiser Health News",0
+"2014-06-22","Kaiser Health News",3
+"2014-06-23","Kaiser Health News",5
+"2014-06-24","Kaiser Health News",7
+"2014-06-25","Kaiser Health News",5
+"2014-06-26","Kaiser Health News",0
+"2014-06-27","Kaiser Health News",7
+"2014-06-28","Kaiser Health News",0
+"2014-06-29","Kaiser Health News",0
+"2014-06-30","Kaiser Health News",12
+"2014-07-01","Kaiser Health News",6
+"2014-07-02","Kaiser Health News",4
+"2014-07-03","Kaiser Health News",6
+"2014-07-04","Kaiser Health News",0
+"2014-07-05","Kaiser Health News",0
+"2014-07-06","Kaiser Health News",1
+"2014-07-07","Kaiser Health News",5
+"2014-07-08","Kaiser Health News",4
+"2014-07-09","Kaiser Health News",5
+"2014-07-10","Kaiser Health News",4
+"2014-07-11","Kaiser Health News",5
+"2014-07-12","Kaiser Health News",0
+"2014-07-13","Kaiser Health News",0
+"2014-07-14","Kaiser Health News",3
+"2014-07-15","Kaiser Health News",2
+"2014-07-16","Kaiser Health News",0
+"2014-07-17","Kaiser Health News",2
+"2014-07-18","Kaiser Health News",1
+"2014-07-19","Kaiser Health News",0
+"2014-07-20","Kaiser Health News",0
+"2014-07-21","Kaiser Health News",0
+"2014-07-22","Kaiser Health News",9
+"2014-07-23","Kaiser Health News",7
+"2014-07-24","Kaiser Health News",0
+"2014-07-25","Kaiser Health News",5
+"2014-07-26","Kaiser Health News",0
+"2014-07-27","Kaiser Health News",0
+"2014-07-28","Kaiser Health News",5
+"2014-07-29","Kaiser Health News",6
+"2014-07-30","Kaiser Health News",4
+"2014-07-31","Kaiser Health News",6
+"2014-08-01","Kaiser Health News",0
+"2014-08-02","Kaiser Health News",0
+"2014-08-03","Kaiser Health News",0
+"2014-08-04","Kaiser Health News",3
+"2014-08-05","Kaiser Health News",0
+"2014-08-06","Kaiser Health News",6
+"2014-08-07","Kaiser Health News",4
+"2014-08-08","Kaiser Health News",4
+"2014-08-09","Kaiser Health News",0
+"2014-08-10","Kaiser Health News",0
+"2014-08-11","Kaiser Health News",7
+"2014-08-12","Kaiser Health News",5
+"2014-08-13","Kaiser Health News",3
+"2014-08-14","Kaiser Health News",0
+"2014-08-15","Kaiser Health News",4
+"2014-08-16","Kaiser Health News",0
+"2014-08-17","Kaiser Health News",0
+"2014-08-18","Kaiser Health News",6
+"2014-08-19","Kaiser Health News",7
+"2014-08-20","Kaiser Health News",6
+"2014-08-21","Kaiser Health News",5
+"2014-08-22","Kaiser Health News",6
+"2014-08-23","Kaiser Health News",0
+"2014-08-24","Kaiser Health News",0
+"2014-08-25","Kaiser Health News",7
+"2014-08-26","Kaiser Health News",4
+"2014-08-27","Kaiser Health News",7
+"2014-08-28","Kaiser Health News",6
+"2014-08-29","Kaiser Health News",3
+"2014-08-30","Kaiser Health News",0
+"2014-08-31","Kaiser Health News",0
+"2014-09-01","Kaiser Health News",0
+"2014-09-02","Kaiser Health News",5
+"2014-09-03","Kaiser Health News",7
+"2014-09-04","Kaiser Health News",2
+"2014-09-05","Kaiser Health News",5
+"2014-09-06","Kaiser Health News",0
+"2014-09-07","Kaiser Health News",0
+"2014-09-08","Kaiser Health News",2
+"2014-09-09","Kaiser Health News",3
+"2014-09-10","Kaiser Health News",3
+"2014-09-11","Kaiser Health News",6
+"2014-09-12","Kaiser Health News",3
+"2014-09-13","Kaiser Health News",0
+"2014-09-14","Kaiser Health News",0
+"2014-09-15","Kaiser Health News",2
+"2014-09-16","Kaiser Health News",7
+"2014-09-17","Kaiser Health News",9
+"2014-09-18","Kaiser Health News",10
+"2014-09-19","Kaiser Health News",5
+"2014-09-20","Kaiser Health News",0
+"2014-09-21","Kaiser Health News",0
+"2014-09-22","Kaiser Health News",4
+"2014-09-23","Kaiser Health News",6
+"2014-09-24","Kaiser Health News",4
+"2014-09-25","Kaiser Health News",5
+"2014-09-26","Kaiser Health News",4
+"2014-09-27","Kaiser Health News",1
+"2014-09-28","Kaiser Health News",0
+"2014-09-29","Kaiser Health News",4
+"2014-09-30","Kaiser Health News",4
+"2014-10-01","Kaiser Health News",3
+"2014-10-02","Kaiser Health News",4
+"2014-10-03","Kaiser Health News",5
+"2014-10-04","Kaiser Health News",1
+"2014-10-05","Kaiser Health News",0
+"2014-10-06","Kaiser Health News",5
+"2014-10-07","Kaiser Health News",5
+"2014-10-08","Kaiser Health News",5
+"2014-10-09","Kaiser Health News",7
+"2014-10-10","Kaiser Health News",6
+"2014-10-11","Kaiser Health News",0
+"2014-10-12","Kaiser Health News",1
+"2014-10-13","Kaiser Health News",6
+"2014-10-14","Kaiser Health News",3
+"2014-10-15","Kaiser Health News",4
+"2014-10-16","Kaiser Health News",6
+"2014-10-17","Kaiser Health News",4
+"2014-10-18","Kaiser Health News",0
+"2014-10-19","Kaiser Health News",0
+"2014-10-20","Kaiser Health News",6
+"2014-10-21","Kaiser Health News",5
+"2014-10-22","Kaiser Health News",4
+"2014-10-23","Kaiser Health News",3
+"2014-10-24","Kaiser Health News",1
+"2014-10-25","Kaiser Health News",0
+"2014-10-26","Kaiser Health News",1
+"2014-10-27","Kaiser Health News",8
+"2014-10-28","Kaiser Health News",10
+"2014-10-29","Kaiser Health News",7
+"2014-10-30","Kaiser Health News",3
+"2014-10-31","Kaiser Health News",7
+"2014-11-01","Kaiser Health News",0
+"2014-11-02","Kaiser Health News",0
+"2014-11-03","Kaiser Health News",5
+"2014-11-04","Kaiser Health News",6
+"2014-11-05","Kaiser Health News",7
+"2014-11-06","Kaiser Health News",4
+"2014-11-07","Kaiser Health News",8
+"2014-11-08","Kaiser Health News",0
+"2014-11-09","Kaiser Health News",0
+"2014-11-10","Kaiser Health News",7
+"2014-11-11","Kaiser Health News",7
+"2014-11-12","Kaiser Health News",8
+"2014-11-13","Kaiser Health News",7
+"2014-11-14","Kaiser Health News",6
+"2014-11-15","Kaiser Health News",0
+"2014-11-16","Kaiser Health News",0
+"2014-11-17","Kaiser Health News",3
+"2014-11-18","Kaiser Health News",8
+"2014-11-19","Kaiser Health News",6
+"2014-11-20","Kaiser Health News",5
+"2014-11-21","Kaiser Health News",6
+"2014-11-22","Kaiser Health News",0
+"2014-11-23","Kaiser Health News",0
+"2014-11-24","Kaiser Health News",5
+"2014-11-25","Kaiser Health News",7
+"2014-11-26","Kaiser Health News",2
+"2014-11-27","Kaiser Health News",0
+"2014-11-28","Kaiser Health News",0
+"2014-11-29","Kaiser Health News",0
+"2014-11-30","Kaiser Health News",0
+"2014-12-01","Kaiser Health News",11
+"2014-12-02","Kaiser Health News",3
+"2014-12-03","Kaiser Health News",4
+"2014-12-04","Kaiser Health News",5
+"2014-12-05","Kaiser Health News",5
+"2014-12-06","Kaiser Health News",0
+"2014-12-07","Kaiser Health News",0
+"2014-12-08","Kaiser Health News",3
+"2014-12-09","Kaiser Health News",2
+"2014-12-10","Kaiser Health News",5
+"2014-12-11","Kaiser Health News",8
+"2014-12-12","Kaiser Health News",2
+"2014-12-13","Kaiser Health News",0
+"2014-12-14","Kaiser Health News",0
+"2014-12-15","Kaiser Health News",3
+"2014-12-16","Kaiser Health News",8
+"2014-12-17","Kaiser Health News",6
+"2014-12-18","Kaiser Health News",5
+"2014-12-19","Kaiser Health News",5
+"2014-12-20","Kaiser Health News",0
+"2014-12-21","Kaiser Health News",0
+"2014-12-22","Kaiser Health News",1
+"2014-12-23","Kaiser Health News",3
+"2014-12-24","Kaiser Health News",3
+"2014-12-25","Kaiser Health News",0
+"2014-12-26","Kaiser Health News",0
+"2014-12-27","Kaiser Health News",0
+"2014-12-28","Kaiser Health News",0
+"2014-12-29","Kaiser Health News",1
+"2014-12-30","Kaiser Health News",1
+"2014-12-31","Kaiser Health News",0
+"2014-01-01","LA Times Health",0
+"2014-01-02","LA Times Health",0
+"2014-01-03","LA Times Health",1
+"2014-01-04","LA Times Health",6
+"2014-01-05","LA Times Health",0
+"2014-01-06","LA Times Health",0
+"2014-01-07","LA Times Health",0
+"2014-01-08","LA Times Health",2
+"2014-01-09","LA Times Health",0
+"2014-01-10","LA Times Health",2
+"2014-01-11","LA Times Health",0
+"2014-01-12","LA Times Health",0
+"2014-01-13","LA Times Health",4
+"2014-01-14","LA Times Health",5
+"2014-01-15","LA Times Health",10
+"2014-01-16","LA Times Health",5
+"2014-01-17","LA Times Health",12
+"2014-01-18","LA Times Health",0
+"2014-01-19","LA Times Health",0
+"2014-01-20","LA Times Health",2
+"2014-01-21","LA Times Health",2
+"2014-01-22","LA Times Health",6
+"2014-01-23","LA Times Health",4
+"2014-01-24","LA Times Health",5
+"2014-01-25","LA Times Health",1
+"2014-01-26","LA Times Health",0
+"2014-01-27","LA Times Health",5
+"2014-01-28","LA Times Health",6
+"2014-01-29","LA Times Health",2
+"2014-01-30","LA Times Health",5
+"2014-01-31","LA Times Health",3
+"2014-02-01","LA Times Health",0
+"2014-02-02","LA Times Health",0
+"2014-02-03","LA Times Health",2
+"2014-02-04","LA Times Health",8
+"2014-02-05","LA Times Health",6
+"2014-02-06","LA Times Health",5
+"2014-02-07","LA Times Health",1
+"2014-02-08","LA Times Health",2
+"2014-02-09","LA Times Health",0
+"2014-02-10","LA Times Health",1
+"2014-02-11","LA Times Health",10
+"2014-02-12","LA Times Health",11
+"2014-02-13","LA Times Health",3
+"2014-02-14","LA Times Health",6
+"2014-02-15","LA Times Health",0
+"2014-02-16","LA Times Health",0
+"2014-02-17","LA Times Health",1
+"2014-02-18","LA Times Health",3
+"2014-02-19","LA Times Health",3
+"2014-02-20","LA Times Health",6
+"2014-02-21","LA Times Health",7
+"2014-02-22","LA Times Health",7
+"2014-02-23","LA Times Health",1
+"2014-02-24","LA Times Health",3
+"2014-02-25","LA Times Health",4
+"2014-02-26","LA Times Health",4
+"2014-02-27","LA Times Health",2
+"2014-02-28","LA Times Health",0
+"2014-03-01","LA Times Health",0
+"2014-03-02","LA Times Health",0
+"2014-03-03","LA Times Health",3
+"2014-03-04","LA Times Health",4
+"2014-03-05","LA Times Health",7
+"2014-03-06","LA Times Health",5
+"2014-03-07","LA Times Health",0
+"2014-03-08","LA Times Health",3
+"2014-03-09","LA Times Health",0
+"2014-03-10","LA Times Health",3
+"2014-03-11","LA Times Health",3
+"2014-03-12","LA Times Health",8
+"2014-03-13","LA Times Health",4
+"2014-03-14","LA Times Health",2
+"2014-03-15","LA Times Health",0
+"2014-03-16","LA Times Health",0
+"2014-03-17","LA Times Health",0
+"2014-03-18","LA Times Health",0
+"2014-03-19","LA Times Health",3
+"2014-03-20","LA Times Health",1
+"2014-03-21","LA Times Health",1
+"2014-03-22","LA Times Health",2
+"2014-03-23","LA Times Health",0
+"2014-03-24","LA Times Health",5
+"2014-03-25","LA Times Health",4
+"2014-03-26","LA Times Health",2
+"2014-03-27","LA Times Health",2
+"2014-03-28","LA Times Health",2
+"2014-03-29","LA Times Health",0
+"2014-03-30","LA Times Health",1
+"2014-03-31","LA Times Health",7
+"2014-04-01","LA Times Health",2
+"2014-04-02","LA Times Health",5
+"2014-04-03","LA Times Health",0
+"2014-04-04","LA Times Health",1
+"2014-04-05","LA Times Health",0
+"2014-04-06","LA Times Health",1
+"2014-04-07","LA Times Health",3
+"2014-04-08","LA Times Health",4
+"2014-04-09","LA Times Health",4
+"2014-04-10","LA Times Health",3
+"2014-04-11","LA Times Health",0
+"2014-04-12","LA Times Health",1
+"2014-04-13","LA Times Health",0
+"2014-04-14","LA Times Health",0
+"2014-04-15","LA Times Health",3
+"2014-04-16","LA Times Health",4
+"2014-04-17","LA Times Health",1
+"2014-04-18","LA Times Health",5
+"2014-04-19","LA Times Health",0
+"2014-04-20","LA Times Health",0
+"2014-04-21","LA Times Health",1
+"2014-04-22","LA Times Health",1
+"2014-04-23","LA Times Health",7
+"2014-04-24","LA Times Health",10
+"2014-04-25","LA Times Health",3
+"2014-04-26","LA Times Health",1
+"2014-04-27","LA Times Health",1
+"2014-04-28","LA Times Health",7
+"2014-04-29","LA Times Health",7
+"2014-04-30","LA Times Health",2
+"2014-05-01","LA Times Health",6
+"2014-05-02","LA Times Health",4
+"2014-05-03","LA Times Health",8
+"2014-05-04","LA Times Health",5
+"2014-05-05","LA Times Health",2
+"2014-05-06","LA Times Health",6
+"2014-05-07","LA Times Health",4
+"2014-05-08","LA Times Health",8
+"2014-05-09","LA Times Health",3
+"2014-05-10","LA Times Health",6
+"2014-05-11","LA Times Health",0
+"2014-05-12","LA Times Health",5
+"2014-05-13","LA Times Health",9
+"2014-05-14","LA Times Health",1
+"2014-05-15","LA Times Health",2
+"2014-05-16","LA Times Health",3
+"2014-05-17","LA Times Health",3
+"2014-05-18","LA Times Health",1
+"2014-05-19","LA Times Health",9
+"2014-05-20","LA Times Health",7
+"2014-05-21","LA Times Health",2
+"2014-05-22","LA Times Health",2
+"2014-05-23","LA Times Health",4
+"2014-05-24","LA Times Health",3
+"2014-05-25","LA Times Health",0
+"2014-05-26","LA Times Health",0
+"2014-05-27","LA Times Health",0
+"2014-05-28","LA Times Health",2
+"2014-05-29","LA Times Health",3
+"2014-05-30","LA Times Health",4
+"2014-05-31","LA Times Health",0
+"2014-06-01","LA Times Health",0
+"2014-06-02","LA Times Health",4
+"2014-06-03","LA Times Health",4
+"2014-06-04","LA Times Health",1
+"2014-06-05","LA Times Health",2
+"2014-06-06","LA Times Health",1
+"2014-06-07","LA Times Health",4
+"2014-06-08","LA Times Health",0
+"2014-06-09","LA Times Health",2
+"2014-06-10","LA Times Health",4
+"2014-06-11","LA Times Health",2
+"2014-06-12","LA Times Health",1
+"2014-06-13","LA Times Health",3
+"2014-06-14","LA Times Health",2
+"2014-06-15","LA Times Health",1
+"2014-06-16","LA Times Health",3
+"2014-06-17","LA Times Health",7
+"2014-06-18","LA Times Health",4
+"2014-06-19","LA Times Health",1
+"2014-06-20","LA Times Health",2
+"2014-06-21","LA Times Health",0
+"2014-06-22","LA Times Health",0
+"2014-06-23","LA Times Health",0
+"2014-06-24","LA Times Health",1
+"2014-06-25","LA Times Health",7
+"2014-06-26","LA Times Health",3
+"2014-06-27","LA Times Health",1
+"2014-06-28","LA Times Health",1
+"2014-06-29","LA Times Health",0
+"2014-06-30","LA Times Health",0
+"2014-07-01","LA Times Health",3
+"2014-07-02","LA Times Health",2
+"2014-07-03","LA Times Health",4
+"2014-07-04","LA Times Health",1
+"2014-07-05","LA Times Health",0
+"2014-07-06","LA Times Health",0
+"2014-07-07","LA Times Health",4
+"2014-07-08","LA Times Health",9
+"2014-07-09","LA Times Health",1
+"2014-07-10","LA Times Health",2
+"2014-07-11","LA Times Health",4
+"2014-07-12","LA Times Health",3
+"2014-07-13","LA Times Health",0
+"2014-07-14","LA Times Health",0
+"2014-07-15","LA Times Health",4
+"2014-07-16","LA Times Health",3
+"2014-07-17","LA Times Health",2
+"2014-07-18","LA Times Health",6
+"2014-07-19","LA Times Health",4
+"2014-07-20","LA Times Health",0
+"2014-07-21","LA Times Health",4
+"2014-07-22","LA Times Health",6
+"2014-07-23","LA Times Health",3
+"2014-07-24","LA Times Health",4
+"2014-07-25","LA Times Health",5
+"2014-07-26","LA Times Health",0
+"2014-07-27","LA Times Health",0
+"2014-07-28","LA Times Health",2
+"2014-07-29","LA Times Health",5
+"2014-07-30","LA Times Health",4
+"2014-07-31","LA Times Health",0
+"2014-08-01","LA Times Health",0
+"2014-08-02","LA Times Health",0
+"2014-08-03","LA Times Health",2
+"2014-08-04","LA Times Health",4
+"2014-08-05","LA Times Health",7
+"2014-08-06","LA Times Health",4
+"2014-08-07","LA Times Health",3
+"2014-08-08","LA Times Health",6
+"2014-08-09","LA Times Health",1
+"2014-08-10","LA Times Health",3
+"2014-08-11","LA Times Health",1
+"2014-08-12","LA Times Health",5
+"2014-08-13","LA Times Health",3
+"2014-08-14","LA Times Health",4
+"2014-08-15","LA Times Health",8
+"2014-08-16","LA Times Health",2
+"2014-08-17","LA Times Health",1
+"2014-08-18","LA Times Health",4
+"2014-08-19","LA Times Health",4
+"2014-08-20","LA Times Health",3
+"2014-08-21","LA Times Health",2
+"2014-08-22","LA Times Health",2
+"2014-08-23","LA Times Health",3
+"2014-08-24","LA Times Health",1
+"2014-08-25","LA Times Health",3
+"2014-08-26","LA Times Health",4
+"2014-08-27","LA Times Health",1
+"2014-08-28","LA Times Health",2
+"2014-08-29","LA Times Health",5
+"2014-08-30","LA Times Health",3
+"2014-08-31","LA Times Health",1
+"2014-09-01","LA Times Health",0
+"2014-09-02","LA Times Health",0
+"2014-09-03","LA Times Health",4
+"2014-09-04","LA Times Health",3
+"2014-09-05","LA Times Health",3
+"2014-09-06","LA Times Health",4
+"2014-09-07","LA Times Health",0
+"2014-09-08","LA Times Health",0
+"2014-09-09","LA Times Health",2
+"2014-09-10","LA Times Health",7
+"2014-09-11","LA Times Health",3
+"2014-09-12","LA Times Health",9
+"2014-09-13","LA Times Health",1
+"2014-09-14","LA Times Health",0
+"2014-09-15","LA Times Health",0
+"2014-09-16","LA Times Health",4
+"2014-09-17","LA Times Health",7
+"2014-09-18","LA Times Health",4
+"2014-09-19","LA Times Health",5
+"2014-09-20","LA Times Health",2
+"2014-09-21","LA Times Health",0
+"2014-09-22","LA Times Health",1
+"2014-09-23","LA Times Health",8
+"2014-09-24","LA Times Health",4
+"2014-09-25","LA Times Health",6
+"2014-09-26","LA Times Health",7
+"2014-09-27","LA Times Health",2
+"2014-09-28","LA Times Health",0
+"2014-09-29","LA Times Health",0
+"2014-09-30","LA Times Health",7
+"2014-10-01","LA Times Health",4
+"2014-10-02","LA Times Health",0
+"2014-10-03","LA Times Health",2
+"2014-10-04","LA Times Health",4
+"2014-10-05","LA Times Health",0
+"2014-10-06","LA Times Health",3
+"2014-10-07","LA Times Health",0
+"2014-10-08","LA Times Health",2
+"2014-10-09","LA Times Health",4
+"2014-10-10","LA Times Health",2
+"2014-10-11","LA Times Health",4
+"2014-10-12","LA Times Health",0
+"2014-10-13","LA Times Health",1
+"2014-10-14","LA Times Health",1
+"2014-10-15","LA Times Health",3
+"2014-10-16","LA Times Health",3
+"2014-10-17","LA Times Health",1
+"2014-10-18","LA Times Health",2
+"2014-10-19","LA Times Health",0
+"2014-10-20","LA Times Health",2
+"2014-10-21","LA Times Health",1
+"2014-10-22","LA Times Health",1
+"2014-10-23","LA Times Health",0
+"2014-10-24","LA Times Health",6
+"2014-10-25","LA Times Health",0
+"2014-10-26","LA Times Health",0
+"2014-10-27","LA Times Health",0
+"2014-10-28","LA Times Health",0
+"2014-10-29","LA Times Health",4
+"2014-10-30","LA Times Health",1
+"2014-10-31","LA Times Health",6
+"2014-11-01","LA Times Health",1
+"2014-11-02","LA Times Health",0
+"2014-11-03","LA Times Health",0
+"2014-11-04","LA Times Health",1
+"2014-11-05","LA Times Health",8
+"2014-11-06","LA Times Health",7
+"2014-11-07","LA Times Health",11
+"2014-11-08","LA Times Health",3
+"2014-11-09","LA Times Health",0
+"2014-11-10","LA Times Health",4
+"2014-11-11","LA Times Health",2
+"2014-11-12","LA Times Health",12
+"2014-11-13","LA Times Health",0
+"2014-11-14","LA Times Health",4
+"2014-11-15","LA Times Health",1
+"2014-11-16","LA Times Health",0
+"2014-11-17","LA Times Health",0
+"2014-11-18","LA Times Health",0
+"2014-11-19","LA Times Health",9
+"2014-11-20","LA Times Health",10
+"2014-11-21","LA Times Health",10
+"2014-11-22","LA Times Health",3
+"2014-11-23","LA Times Health",0
+"2014-11-24","LA Times Health",1
+"2014-11-25","LA Times Health",6
+"2014-11-26","LA Times Health",5
+"2014-11-27","LA Times Health",6
+"2014-11-28","LA Times Health",3
+"2014-11-29","LA Times Health",0
+"2014-11-30","LA Times Health",0
+"2014-12-01","LA Times Health",0
+"2014-12-02","LA Times Health",9
+"2014-12-03","LA Times Health",9
+"2014-12-04","LA Times Health",11
+"2014-12-05","LA Times Health",9
+"2014-12-06","LA Times Health",2
+"2014-12-07","LA Times Health",0
+"2014-12-08","LA Times Health",1
+"2014-12-09","LA Times Health",4
+"2014-12-10","LA Times Health",9
+"2014-12-11","LA Times Health",1
+"2014-12-12","LA Times Health",5
+"2014-12-13","LA Times Health",1
+"2014-12-14","LA Times Health",0
+"2014-12-15","LA Times Health",7
+"2014-12-16","LA Times Health",10
+"2014-12-17","LA Times Health",6
+"2014-12-18","LA Times Health",1
+"2014-12-19","LA Times Health",3
+"2014-12-20","LA Times Health",1
+"2014-12-21","LA Times Health",0
+"2014-12-22","LA Times Health",5
+"2014-12-23","LA Times Health",11
+"2014-12-24","LA Times Health",2
+"2014-12-25","LA Times Health",0
+"2014-12-26","LA Times Health",3
+"2014-12-27","LA Times Health",1
+"2014-12-28","LA Times Health",0
+"2014-12-29","LA Times Health",2
+"2014-12-30","LA Times Health",7
+"2014-12-31","LA Times Health",2
+"2014-01-01","NBC Health",3
+"2014-01-02","NBC Health",5
+"2014-01-03","NBC Health",9
+"2014-01-04","NBC Health",1
+"2014-01-05","NBC Health",1
+"2014-01-06","NBC Health",5
+"2014-01-07","NBC Health",3
+"2014-01-08","NBC Health",7
+"2014-01-09","NBC Health",4
+"2014-01-10","NBC Health",2
+"2014-01-11","NBC Health",2
+"2014-01-12","NBC Health",4
+"2014-01-13","NBC Health",11
+"2014-01-14","NBC Health",2
+"2014-01-15","NBC Health",1
+"2014-01-16","NBC Health",0
+"2014-01-17","NBC Health",3
+"2014-01-18","NBC Health",2
+"2014-01-19","NBC Health",1
+"2014-01-20","NBC Health",4
+"2014-01-21","NBC Health",4
+"2014-01-22","NBC Health",9
+"2014-01-23","NBC Health",18
+"2014-01-24","NBC Health",12
+"2014-01-25","NBC Health",0
+"2014-01-26","NBC Health",4
+"2014-01-27","NBC Health",8
+"2014-01-28","NBC Health",11
+"2014-01-29","NBC Health",9
+"2014-01-30","NBC Health",5
+"2014-01-31","NBC Health",4
+"2014-02-01","NBC Health",1
+"2014-02-02","NBC Health",2
+"2014-02-03","NBC Health",6
+"2014-02-04","NBC Health",6
+"2014-02-05","NBC Health",15
+"2014-02-06","NBC Health",11
+"2014-02-07","NBC Health",9
+"2014-02-08","NBC Health",2
+"2014-02-09","NBC Health",2
+"2014-02-10","NBC Health",12
+"2014-02-11","NBC Health",9
+"2014-02-12","NBC Health",14
+"2014-02-13","NBC Health",12
+"2014-02-14","NBC Health",11
+"2014-02-15","NBC Health",4
+"2014-02-16","NBC Health",1
+"2014-02-17","NBC Health",7
+"2014-02-18","NBC Health",8
+"2014-02-19","NBC Health",7
+"2014-02-20","NBC Health",14
+"2014-02-21","NBC Health",37
+"2014-02-22","NBC Health",25
+"2014-02-23","NBC Health",1
+"2014-02-24","NBC Health",12
+"2014-02-25","NBC Health",12
+"2014-02-26","NBC Health",19
+"2014-02-27","NBC Health",13
+"2014-02-28","NBC Health",11
+"2014-03-01","NBC Health",0
+"2014-03-02","NBC Health",1
+"2014-03-03","NBC Health",9
+"2014-03-04","NBC Health",15
+"2014-03-05","NBC Health",15
+"2014-03-06","NBC Health",9
+"2014-03-07","NBC Health",13
+"2014-03-08","NBC Health",2
+"2014-03-09","NBC Health",3
+"2014-03-10","NBC Health",9
+"2014-03-11","NBC Health",16
+"2014-03-12","NBC Health",23
+"2014-03-13","NBC Health",13
+"2014-03-14","NBC Health",12
+"2014-03-15","NBC Health",1
+"2014-03-16","NBC Health",1
+"2014-03-17","NBC Health",11
+"2014-03-18","NBC Health",12
+"2014-03-19","NBC Health",8
+"2014-03-20","NBC Health",13
+"2014-03-21","NBC Health",11
+"2014-03-22","NBC Health",2
+"2014-03-23","NBC Health",4
+"2014-03-24","NBC Health",10
+"2014-03-25","NBC Health",11
+"2014-03-26","NBC Health",13
+"2014-03-27","NBC Health",9
+"2014-03-28","NBC Health",9
+"2014-03-29","NBC Health",5
+"2014-03-30","NBC Health",4
+"2014-03-31","NBC Health",21
+"2014-04-01","NBC Health",17
+"2014-04-02","NBC Health",21
+"2014-04-03","NBC Health",12
+"2014-04-04","NBC Health",8
+"2014-04-05","NBC Health",3
+"2014-04-06","NBC Health",1
+"2014-04-07","NBC Health",11
+"2014-04-08","NBC Health",16
+"2014-04-09","NBC Health",14
+"2014-04-10","NBC Health",10
+"2014-04-11","NBC Health",8
+"2014-04-12","NBC Health",1
+"2014-04-13","NBC Health",3
+"2014-04-14","NBC Health",10
+"2014-04-15","NBC Health",8
+"2014-04-16","NBC Health",21
+"2014-04-17","NBC Health",10
+"2014-04-18","NBC Health",5
+"2014-04-19","NBC Health",5
+"2014-04-20","NBC Health",1
+"2014-04-21","NBC Health",12
+"2014-04-22","NBC Health",12
+"2014-04-23","NBC Health",6
+"2014-04-24","NBC Health",17
+"2014-04-25","NBC Health",14
+"2014-04-26","NBC Health",1
+"2014-04-27","NBC Health",2
+"2014-04-28","NBC Health",11
+"2014-04-29","NBC Health",6
+"2014-04-30","NBC Health",11
+"2014-05-01","NBC Health",14
+"2014-05-02","NBC Health",8
+"2014-05-03","NBC Health",7
+"2014-05-04","NBC Health",4
+"2014-05-05","NBC Health",12
+"2014-05-06","NBC Health",10
+"2014-05-07","NBC Health",8
+"2014-05-08","NBC Health",9
+"2014-05-09","NBC Health",9
+"2014-05-10","NBC Health",2
+"2014-05-11","NBC Health",4
+"2014-05-12","NBC Health",15
+"2014-05-13","NBC Health",24
+"2014-05-14","NBC Health",14
+"2014-05-15","NBC Health",12
+"2014-05-16","NBC Health",9
+"2014-05-17","NBC Health",4
+"2014-05-18","NBC Health",3
+"2014-05-19","NBC Health",11
+"2014-05-20","NBC Health",12
+"2014-05-21","NBC Health",11
+"2014-05-22","NBC Health",10
+"2014-05-23","NBC Health",8
+"2014-05-24","NBC Health",7
+"2014-05-25","NBC Health",3
+"2014-05-26","NBC Health",4
+"2014-05-27","NBC Health",10
+"2014-05-28","NBC Health",11
+"2014-05-29","NBC Health",10
+"2014-05-30","NBC Health",10
+"2014-05-31","NBC Health",3
+"2014-06-01","NBC Health",4
+"2014-06-02","NBC Health",8
+"2014-06-03","NBC Health",9
+"2014-06-04","NBC Health",9
+"2014-06-05","NBC Health",12
+"2014-06-06","NBC Health",5
+"2014-06-07","NBC Health",0
+"2014-06-08","NBC Health",4
+"2014-06-09","NBC Health",6
+"2014-06-10","NBC Health",11
+"2014-06-11","NBC Health",8
+"2014-06-12","NBC Health",12
+"2014-06-13","NBC Health",6
+"2014-06-14","NBC Health",0
+"2014-06-15","NBC Health",1
+"2014-06-16","NBC Health",10
+"2014-06-17","NBC Health",12
+"2014-06-18","NBC Health",4
+"2014-06-19","NBC Health",9
+"2014-06-20","NBC Health",14
+"2014-06-21","NBC Health",2
+"2014-06-22","NBC Health",1
+"2014-06-23","NBC Health",5
+"2014-06-24","NBC Health",13
+"2014-06-25","NBC Health",11
+"2014-06-26","NBC Health",6
+"2014-06-27","NBC Health",11
+"2014-06-28","NBC Health",1
+"2014-06-29","NBC Health",0
+"2014-06-30","NBC Health",0
+"2014-07-01","NBC Health",0
+"2014-07-02","NBC Health",0
+"2014-07-03","NBC Health",0
+"2014-07-04","NBC Health",0
+"2014-07-05","NBC Health",0
+"2014-07-06","NBC Health",0
+"2014-07-07","NBC Health",0
+"2014-07-08","NBC Health",0
+"2014-07-09","NBC Health",0
+"2014-07-10","NBC Health",0
+"2014-07-11","NBC Health",0
+"2014-07-12","NBC Health",0
+"2014-07-13","NBC Health",0
+"2014-07-14","NBC Health",0
+"2014-07-15","NBC Health",0
+"2014-07-16","NBC Health",0
+"2014-07-17","NBC Health",0
+"2014-07-18","NBC Health",0
+"2014-07-19","NBC Health",0
+"2014-07-20","NBC Health",0
+"2014-07-21","NBC Health",0
+"2014-07-22","NBC Health",0
+"2014-07-23","NBC Health",0
+"2014-07-24","NBC Health",0
+"2014-07-25","NBC Health",0
+"2014-07-26","NBC Health",0
+"2014-07-27","NBC Health",0
+"2014-07-28","NBC Health",0
+"2014-07-29","NBC Health",0
+"2014-07-30","NBC Health",0
+"2014-07-31","NBC Health",0
+"2014-08-01","NBC Health",0
+"2014-08-02","NBC Health",0
+"2014-08-03","NBC Health",0
+"2014-08-04","NBC Health",0
+"2014-08-05","NBC Health",0
+"2014-08-06","NBC Health",0
+"2014-08-07","NBC Health",0
+"2014-08-08","NBC Health",0
+"2014-08-09","NBC Health",0
+"2014-08-10","NBC Health",0
+"2014-08-11","NBC Health",0
+"2014-08-12","NBC Health",0
+"2014-08-13","NBC Health",0
+"2014-08-14","NBC Health",0
+"2014-08-15","NBC Health",0
+"2014-08-16","NBC Health",0
+"2014-08-17","NBC Health",0
+"2014-08-18","NBC Health",0
+"2014-08-19","NBC Health",0
+"2014-08-20","NBC Health",0
+"2014-08-21","NBC Health",0
+"2014-08-22","NBC Health",0
+"2014-08-23","NBC Health",0
+"2014-08-24","NBC Health",0
+"2014-08-25","NBC Health",0
+"2014-08-26","NBC Health",0
+"2014-08-27","NBC Health",0
+"2014-08-28","NBC Health",0
+"2014-08-29","NBC Health",0
+"2014-08-30","NBC Health",0
+"2014-08-31","NBC Health",0
+"2014-09-01","NBC Health",0
+"2014-09-02","NBC Health",0
+"2014-09-03","NBC Health",0
+"2014-09-04","NBC Health",0
+"2014-09-05","NBC Health",0
+"2014-09-06","NBC Health",0
+"2014-09-07","NBC Health",0
+"2014-09-08","NBC Health",0
+"2014-09-09","NBC Health",0
+"2014-09-10","NBC Health",0
+"2014-09-11","NBC Health",0
+"2014-09-12","NBC Health",0
+"2014-09-13","NBC Health",0
+"2014-09-14","NBC Health",0
+"2014-09-15","NBC Health",0
+"2014-09-16","NBC Health",0
+"2014-09-17","NBC Health",0
+"2014-09-18","NBC Health",0
+"2014-09-19","NBC Health",0
+"2014-09-20","NBC Health",0
+"2014-09-21","NBC Health",0
+"2014-09-22","NBC Health",0
+"2014-09-23","NBC Health",0
+"2014-09-24","NBC Health",0
+"2014-09-25","NBC Health",0
+"2014-09-26","NBC Health",0
+"2014-09-27","NBC Health",0
+"2014-09-28","NBC Health",0
+"2014-09-29","NBC Health",0
+"2014-09-30","NBC Health",0
+"2014-10-01","NBC Health",0
+"2014-10-02","NBC Health",0
+"2014-10-03","NBC Health",0
+"2014-10-04","NBC Health",0
+"2014-10-05","NBC Health",0
+"2014-10-06","NBC Health",0
+"2014-10-07","NBC Health",0
+"2014-10-08","NBC Health",11
+"2014-10-09","NBC Health",14
+"2014-10-10","NBC Health",15
+"2014-10-11","NBC Health",8
+"2014-10-12","NBC Health",11
+"2014-10-13","NBC Health",7
+"2014-10-14","NBC Health",20
+"2014-10-15","NBC Health",24
+"2014-10-16","NBC Health",18
+"2014-10-17","NBC Health",17
+"2014-10-18","NBC Health",8
+"2014-10-19","NBC Health",1
+"2014-10-20","NBC Health",11
+"2014-10-21","NBC Health",11
+"2014-10-22","NBC Health",15
+"2014-10-23","NBC Health",12
+"2014-10-24","NBC Health",22
+"2014-10-25","NBC Health",7
+"2014-10-26","NBC Health",7
+"2014-10-27","NBC Health",12
+"2014-10-28","NBC Health",10
+"2014-10-29","NBC Health",18
+"2014-10-30","NBC Health",12
+"2014-10-31","NBC Health",3
+"2014-11-01","NBC Health",1
+"2014-11-02","NBC Health",4
+"2014-11-03","NBC Health",6
+"2014-11-04","NBC Health",9
+"2014-11-05","NBC Health",10
+"2014-11-06","NBC Health",8
+"2014-11-07","NBC Health",6
+"2014-11-08","NBC Health",3
+"2014-11-09","NBC Health",6
+"2014-11-10","NBC Health",5
+"2014-11-11","NBC Health",13
+"2014-11-12","NBC Health",7
+"2014-11-13","NBC Health",7
+"2014-11-14","NBC Health",5
+"2014-11-15","NBC Health",7
+"2014-11-16","NBC Health",6
+"2014-11-17","NBC Health",14
+"2014-11-18","NBC Health",6
+"2014-11-19","NBC Health",11
+"2014-11-20","NBC Health",6
+"2014-11-21","NBC Health",8
+"2014-11-22","NBC Health",1
+"2014-11-23","NBC Health",2
+"2014-11-24","NBC Health",4
+"2014-11-25","NBC Health",10
+"2014-11-26","NBC Health",9
+"2014-11-27","NBC Health",1
+"2014-11-28","NBC Health",4
+"2014-11-29","NBC Health",0
+"2014-11-30","NBC Health",1
+"2014-12-01","NBC Health",4
+"2014-12-02","NBC Health",12
+"2014-12-03","NBC Health",9
+"2014-12-04","NBC Health",9
+"2014-12-05","NBC Health",3
+"2014-12-06","NBC Health",4
+"2014-12-07","NBC Health",3
+"2014-12-08","NBC Health",3
+"2014-12-09","NBC Health",2
+"2014-12-10","NBC Health",5
+"2014-12-11","NBC Health",8
+"2014-12-12","NBC Health",3
+"2014-12-13","NBC Health",1
+"2014-12-14","NBC Health",1
+"2014-12-15","NBC Health",5
+"2014-12-16","NBC Health",5
+"2014-12-17","NBC Health",12
+"2014-12-18","NBC Health",5
+"2014-12-19","NBC Health",4
+"2014-12-20","NBC Health",3
+"2014-12-21","NBC Health",4
+"2014-12-22","NBC Health",3
+"2014-12-23","NBC Health",9
+"2014-12-24","NBC Health",4
+"2014-12-25","NBC Health",1
+"2014-12-26","NBC Health",4
+"2014-12-27","NBC Health",0
+"2014-12-28","NBC Health",0
+"2014-12-29","NBC Health",0
+"2014-12-30","NBC Health",0
+"2014-12-31","NBC Health",0
+"2014-01-01","NPR Health",7
+"2014-01-02","NPR Health",7
+"2014-01-03","NPR Health",12
+"2014-01-04","NPR Health",4
+"2014-01-05","NPR Health",0
+"2014-01-06","NPR Health",6
+"2014-01-07","NPR Health",9
+"2014-01-08","NPR Health",7
+"2014-01-09","NPR Health",5
+"2014-01-10","NPR Health",4
+"2014-01-11","NPR Health",4
+"2014-01-12","NPR Health",1
+"2014-01-13","NPR Health",6
+"2014-01-14","NPR Health",10
+"2014-01-15","NPR Health",8
+"2014-01-16","NPR Health",6
+"2014-01-17","NPR Health",9
+"2014-01-18","NPR Health",1
+"2014-01-19","NPR Health",0
+"2014-01-20","NPR Health",7
+"2014-01-21","NPR Health",6
+"2014-01-22","NPR Health",7
+"2014-01-23","NPR Health",7
+"2014-01-24","NPR Health",8
+"2014-01-25","NPR Health",2
+"2014-01-26","NPR Health",2
+"2014-01-27","NPR Health",6
+"2014-01-28","NPR Health",8
+"2014-01-29","NPR Health",7
+"2014-01-30","NPR Health",8
+"2014-01-31","NPR Health",7
+"2014-02-01","NPR Health",1
+"2014-02-02","NPR Health",3
+"2014-02-03","NPR Health",7
+"2014-02-04","NPR Health",13
+"2014-02-05","NPR Health",16
+"2014-02-06","NPR Health",11
+"2014-02-07","NPR Health",5
+"2014-02-08","NPR Health",1
+"2014-02-09","NPR Health",1
+"2014-02-10","NPR Health",10
+"2014-02-11","NPR Health",9
+"2014-02-12","NPR Health",11
+"2014-02-13","NPR Health",6
+"2014-02-14","NPR Health",10
+"2014-02-15","NPR Health",4
+"2014-02-16","NPR Health",4
+"2014-02-17","NPR Health",2
+"2014-02-18","NPR Health",6
+"2014-02-19","NPR Health",10
+"2014-02-20","NPR Health",5
+"2014-02-21","NPR Health",7
+"2014-02-22","NPR Health",1
+"2014-02-23","NPR Health",0
+"2014-02-24","NPR Health",5
+"2014-02-25","NPR Health",9
+"2014-02-26","NPR Health",8
+"2014-02-27","NPR Health",11
+"2014-02-28","NPR Health",7
+"2014-03-01","NPR Health",0
+"2014-03-02","NPR Health",1
+"2014-03-03","NPR Health",5
+"2014-03-04","NPR Health",6
+"2014-03-05","NPR Health",6
+"2014-03-06","NPR Health",13
+"2014-03-07","NPR Health",9
+"2014-03-08","NPR Health",3
+"2014-03-09","NPR Health",1
+"2014-03-10","NPR Health",5
+"2014-03-11","NPR Health",10
+"2014-03-12","NPR Health",6
+"2014-03-13","NPR Health",7
+"2014-03-14","NPR Health",6
+"2014-03-15","NPR Health",4
+"2014-03-16","NPR Health",3
+"2014-03-17","NPR Health",3
+"2014-03-18","NPR Health",11
+"2014-03-19","NPR Health",10
+"2014-03-20","NPR Health",5
+"2014-03-21","NPR Health",6
+"2014-03-22","NPR Health",1
+"2014-03-23","NPR Health",1
+"2014-03-24","NPR Health",7
+"2014-03-25","NPR Health",13
+"2014-03-26","NPR Health",9
+"2014-03-27","NPR Health",6
+"2014-03-28","NPR Health",6
+"2014-03-29","NPR Health",3
+"2014-03-30","NPR Health",4
+"2014-03-31","NPR Health",10
+"2014-04-01","NPR Health",7
+"2014-04-02","NPR Health",8
+"2014-04-03","NPR Health",7
+"2014-04-04","NPR Health",2
+"2014-04-05","NPR Health",3
+"2014-04-06","NPR Health",4
+"2014-04-07","NPR Health",7
+"2014-04-08","NPR Health",9
+"2014-04-09","NPR Health",7
+"2014-04-10","NPR Health",5
+"2014-04-11","NPR Health",8
+"2014-04-12","NPR Health",2
+"2014-04-13","NPR Health",2
+"2014-04-14","NPR Health",7
+"2014-04-15","NPR Health",7
+"2014-04-16","NPR Health",6
+"2014-04-17","NPR Health",9
+"2014-04-18","NPR Health",4
+"2014-04-19","NPR Health",5
+"2014-04-20","NPR Health",0
+"2014-04-21","NPR Health",9
+"2014-04-22","NPR Health",6
+"2014-04-23","NPR Health",6
+"2014-04-24","NPR Health",13
+"2014-04-25","NPR Health",6
+"2014-04-26","NPR Health",1
+"2014-04-27","NPR Health",3
+"2014-04-28","NPR Health",6
+"2014-04-29","NPR Health",6
+"2014-04-30","NPR Health",6
+"2014-05-01","NPR Health",9
+"2014-05-02","NPR Health",7
+"2014-05-03","NPR Health",2
+"2014-05-04","NPR Health",2
+"2014-05-05","NPR Health",7
+"2014-05-06","NPR Health",6
+"2014-05-07","NPR Health",10
+"2014-05-08","NPR Health",10
+"2014-05-09","NPR Health",7
+"2014-05-10","NPR Health",1
+"2014-05-11","NPR Health",2
+"2014-05-12","NPR Health",7
+"2014-05-13","NPR Health",7
+"2014-05-14","NPR Health",9
+"2014-05-15","NPR Health",6
+"2014-05-16","NPR Health",9
+"2014-05-17","NPR Health",6
+"2014-05-18","NPR Health",3
+"2014-05-19","NPR Health",9
+"2014-05-20","NPR Health",11
+"2014-05-21","NPR Health",8
+"2014-05-22","NPR Health",11
+"2014-05-23","NPR Health",3
+"2014-05-24","NPR Health",3
+"2014-05-25","NPR Health",1
+"2014-05-26","NPR Health",3
+"2014-05-27","NPR Health",9
+"2014-05-28","NPR Health",10
+"2014-05-29","NPR Health",6
+"2014-05-30","NPR Health",10
+"2014-05-31","NPR Health",3
+"2014-06-01","NPR Health",1
+"2014-06-02","NPR Health",9
+"2014-06-03","NPR Health",8
+"2014-06-04","NPR Health",5
+"2014-06-05","NPR Health",6
+"2014-06-06","NPR Health",4
+"2014-06-07","NPR Health",3
+"2014-06-08","NPR Health",3
+"2014-06-09","NPR Health",10
+"2014-06-10","NPR Health",7
+"2014-06-11","NPR Health",4
+"2014-06-12","NPR Health",7
+"2014-06-13","NPR Health",3
+"2014-06-14","NPR Health",1
+"2014-06-15","NPR Health",3
+"2014-06-16","NPR Health",4
+"2014-06-17","NPR Health",5
+"2014-06-18","NPR Health",10
+"2014-06-19","NPR Health",4
+"2014-06-20","NPR Health",8
+"2014-06-21","NPR Health",2
+"2014-06-22","NPR Health",6
+"2014-06-23","NPR Health",12
+"2014-06-24","NPR Health",5
+"2014-06-25","NPR Health",5
+"2014-06-26","NPR Health",8
+"2014-06-27","NPR Health",6
+"2014-06-28","NPR Health",1
+"2014-06-29","NPR Health",1
+"2014-06-30","NPR Health",8
+"2014-07-01","NPR Health",5
+"2014-07-02","NPR Health",7
+"2014-07-03","NPR Health",3
+"2014-07-04","NPR Health",3
+"2014-07-05","NPR Health",3
+"2014-07-06","NPR Health",0
+"2014-07-07","NPR Health",5
+"2014-07-08","NPR Health",9
+"2014-07-09","NPR Health",12
+"2014-07-10","NPR Health",13
+"2014-07-11","NPR Health",11
+"2014-07-12","NPR Health",5
+"2014-07-13","NPR Health",4
+"2014-07-14","NPR Health",9
+"2014-07-15","NPR Health",8
+"2014-07-16","NPR Health",10
+"2014-07-17","NPR Health",4
+"2014-07-18","NPR Health",7
+"2014-07-19","NPR Health",2
+"2014-07-20","NPR Health",4
+"2014-07-21","NPR Health",5
+"2014-07-22","NPR Health",15
+"2014-07-23","NPR Health",15
+"2014-07-24","NPR Health",11
+"2014-07-25","NPR Health",5
+"2014-07-26","NPR Health",0
+"2014-07-27","NPR Health",1
+"2014-07-28","NPR Health",12
+"2014-07-29","NPR Health",12
+"2014-07-30","NPR Health",7
+"2014-07-31","NPR Health",8
+"2014-08-01","NPR Health",8
+"2014-08-02","NPR Health",6
+"2014-08-03","NPR Health",6
+"2014-08-04","NPR Health",7
+"2014-08-05","NPR Health",11
+"2014-08-06","NPR Health",10
+"2014-08-07","NPR Health",9
+"2014-08-08","NPR Health",9
+"2014-08-09","NPR Health",2
+"2014-08-10","NPR Health",7
+"2014-08-11","NPR Health",6
+"2014-08-12","NPR Health",13
+"2014-08-13","NPR Health",9
+"2014-08-14","NPR Health",9
+"2014-08-15","NPR Health",11
+"2014-08-16","NPR Health",1
+"2014-08-17","NPR Health",5
+"2014-08-18","NPR Health",8
+"2014-08-19","NPR Health",11
+"2014-08-20","NPR Health",6
+"2014-08-21","NPR Health",14
+"2014-08-22","NPR Health",7
+"2014-08-23","NPR Health",3
+"2014-08-24","NPR Health",6
+"2014-08-25","NPR Health",7
+"2014-08-26","NPR Health",8
+"2014-08-27","NPR Health",6
+"2014-08-28","NPR Health",12
+"2014-08-29","NPR Health",4
+"2014-08-30","NPR Health",5
+"2014-08-31","NPR Health",3
+"2014-09-01","NPR Health",9
+"2014-09-02","NPR Health",9
+"2014-09-03","NPR Health",11
+"2014-09-04","NPR Health",12
+"2014-09-05","NPR Health",10
+"2014-09-06","NPR Health",6
+"2014-09-07","NPR Health",3
+"2014-09-08","NPR Health",10
+"2014-09-09","NPR Health",9
+"2014-09-10","NPR Health",7
+"2014-09-11","NPR Health",8
+"2014-09-12","NPR Health",9
+"2014-09-13","NPR Health",4
+"2014-09-14","NPR Health",8
+"2014-09-15","NPR Health",9
+"2014-09-16","NPR Health",14
+"2014-09-17","NPR Health",9
+"2014-09-18","NPR Health",6
+"2014-09-19","NPR Health",11
+"2014-09-20","NPR Health",5
+"2014-09-21","NPR Health",5
+"2014-09-22","NPR Health",7
+"2014-09-23","NPR Health",10
+"2014-09-24","NPR Health",10
+"2014-09-25","NPR Health",8
+"2014-09-26","NPR Health",7
+"2014-09-27","NPR Health",3
+"2014-09-28","NPR Health",6
+"2014-09-29","NPR Health",6
+"2014-09-30","NPR Health",11
+"2014-10-01","NPR Health",15
+"2014-10-02","NPR Health",15
+"2014-10-03","NPR Health",13
+"2014-10-04","NPR Health",7
+"2014-10-05","NPR Health",2
+"2014-10-06","NPR Health",12
+"2014-10-07","NPR Health",11
+"2014-10-08","NPR Health",15
+"2014-10-09","NPR Health",15
+"2014-10-10","NPR Health",10
+"2014-10-11","NPR Health",6
+"2014-10-12","NPR Health",7
+"2014-10-13","NPR Health",8
+"2014-10-14","NPR Health",13
+"2014-10-15","NPR Health",11
+"2014-10-16","NPR Health",11
+"2014-10-17","NPR Health",15
+"2014-10-18","NPR Health",5
+"2014-10-19","NPR Health",4
+"2014-10-20","NPR Health",13
+"2014-10-21","NPR Health",9
+"2014-10-22","NPR Health",9
+"2014-10-23","NPR Health",12
+"2014-10-24","NPR Health",14
+"2014-10-25","NPR Health",7
+"2014-10-26","NPR Health",6
+"2014-10-27","NPR Health",17
+"2014-10-28","NPR Health",13
+"2014-10-29","NPR Health",10
+"2014-10-30","NPR Health",9
+"2014-10-31","NPR Health",12
+"2014-11-01","NPR Health",3
+"2014-11-02","NPR Health",5
+"2014-11-03","NPR Health",7
+"2014-11-04","NPR Health",6
+"2014-11-05","NPR Health",8
+"2014-11-06","NPR Health",6
+"2014-11-07","NPR Health",8
+"2014-11-08","NPR Health",1
+"2014-11-09","NPR Health",2
+"2014-11-10","NPR Health",10
+"2014-11-11","NPR Health",12
+"2014-11-12","NPR Health",6
+"2014-11-13","NPR Health",7
+"2014-11-14","NPR Health",5
+"2014-11-15","NPR Health",3
+"2014-11-16","NPR Health",0
+"2014-11-17","NPR Health",11
+"2014-11-18","NPR Health",11
+"2014-11-19","NPR Health",9
+"2014-11-20","NPR Health",11
+"2014-11-21","NPR Health",7
+"2014-11-22","NPR Health",2
+"2014-11-23","NPR Health",6
+"2014-11-24","NPR Health",7
+"2014-11-25","NPR Health",8
+"2014-11-26","NPR Health",5
+"2014-11-27","NPR Health",3
+"2014-11-28","NPR Health",3
+"2014-11-29","NPR Health",3
+"2014-11-30","NPR Health",5
+"2014-12-01","NPR Health",5
+"2014-12-02","NPR Health",9
+"2014-12-03","NPR Health",8
+"2014-12-04","NPR Health",9
+"2014-12-05","NPR Health",7
+"2014-12-06","NPR Health",2
+"2014-12-07","NPR Health",4
+"2014-12-08","NPR Health",9
+"2014-12-09","NPR Health",6
+"2014-12-10","NPR Health",7
+"2014-12-11","NPR Health",8
+"2014-12-12","NPR Health",8
+"2014-12-13","NPR Health",1
+"2014-12-14","NPR Health",4
+"2014-12-15","NPR Health",9
+"2014-12-16","NPR Health",10
+"2014-12-17","NPR Health",6
+"2014-12-18","NPR Health",7
+"2014-12-19","NPR Health",6
+"2014-12-20","NPR Health",2
+"2014-12-21","NPR Health",3
+"2014-12-22","NPR Health",4
+"2014-12-23","NPR Health",4
+"2014-12-24","NPR Health",5
+"2014-12-25","NPR Health",0
+"2014-12-26","NPR Health",0
+"2014-12-27","NPR Health",0
+"2014-12-28","NPR Health",0
+"2014-12-29","NPR Health",0
+"2014-12-30","NPR Health",0
+"2014-12-31","NPR Health",0
+"2014-01-01","NY Times Health",2
+"2014-01-02","NY Times Health",9
+"2014-01-03","NY Times Health",1
+"2014-01-04","NY Times Health",0
+"2014-01-05","NY Times Health",0
+"2014-01-06","NY Times Health",11
+"2014-01-07","NY Times Health",4
+"2014-01-08","NY Times Health",9
+"2014-01-09","NY Times Health",12
+"2014-01-10","NY Times Health",9
+"2014-01-11","NY Times Health",0
+"2014-01-12","NY Times Health",1
+"2014-01-13","NY Times Health",13
+"2014-01-14","NY Times Health",8
+"2014-01-15","NY Times Health",12
+"2014-01-16","NY Times Health",8
+"2014-01-17","NY Times Health",6
+"2014-01-18","NY Times Health",0
+"2014-01-19","NY Times Health",0
+"2014-01-20","NY Times Health",12
+"2014-01-21","NY Times Health",1
+"2014-01-22","NY Times Health",6
+"2014-01-23","NY Times Health",4
+"2014-01-24","NY Times Health",5
+"2014-01-25","NY Times Health",0
+"2014-01-26","NY Times Health",0
+"2014-01-27","NY Times Health",11
+"2014-01-28","NY Times Health",3
+"2014-01-29","NY Times Health",4
+"2014-01-30","NY Times Health",4
+"2014-01-31","NY Times Health",6
+"2014-02-01","NY Times Health",0
+"2014-02-02","NY Times Health",0
+"2014-02-03","NY Times Health",14
+"2014-02-04","NY Times Health",8
+"2014-02-05","NY Times Health",4
+"2014-02-06","NY Times Health",8
+"2014-02-07","NY Times Health",9
+"2014-02-08","NY Times Health",2
+"2014-02-09","NY Times Health",0
+"2014-02-10","NY Times Health",17
+"2014-02-11","NY Times Health",6
+"2014-02-12","NY Times Health",9
+"2014-02-13","NY Times Health",7
+"2014-02-14","NY Times Health",7
+"2014-02-15","NY Times Health",3
+"2014-02-16","NY Times Health",0
+"2014-02-17","NY Times Health",15
+"2014-02-18","NY Times Health",3
+"2014-02-19","NY Times Health",8
+"2014-02-20","NY Times Health",8
+"2014-02-21","NY Times Health",10
+"2014-02-22","NY Times Health",0
+"2014-02-23","NY Times Health",1
+"2014-02-24","NY Times Health",14
+"2014-02-25","NY Times Health",10
+"2014-02-26","NY Times Health",7
+"2014-02-27","NY Times Health",8
+"2014-02-28","NY Times Health",6
+"2014-03-01","NY Times Health",0
+"2014-03-02","NY Times Health",1
+"2014-03-03","NY Times Health",19
+"2014-03-04","NY Times Health",6
+"2014-03-05","NY Times Health",5
+"2014-03-06","NY Times Health",7
+"2014-03-07","NY Times Health",5
+"2014-03-08","NY Times Health",0
+"2014-03-09","NY Times Health",1
+"2014-03-10","NY Times Health",9
+"2014-03-11","NY Times Health",18
+"2014-03-12","NY Times Health",13
+"2014-03-13","NY Times Health",9
+"2014-03-14","NY Times Health",8
+"2014-03-15","NY Times Health",0
+"2014-03-16","NY Times Health",0
+"2014-03-17","NY Times Health",12
+"2014-03-18","NY Times Health",2
+"2014-03-19","NY Times Health",5
+"2014-03-20","NY Times Health",12
+"2014-03-21","NY Times Health",8
+"2014-03-22","NY Times Health",0
+"2014-03-23","NY Times Health",0
+"2014-03-24","NY Times Health",16
+"2014-03-25","NY Times Health",7
+"2014-03-26","NY Times Health",8
+"2014-03-27","NY Times Health",11
+"2014-03-28","NY Times Health",6
+"2014-03-29","NY Times Health",1
+"2014-03-30","NY Times Health",0
+"2014-03-31","NY Times Health",14
+"2014-04-01","NY Times Health",9
+"2014-04-02","NY Times Health",5
+"2014-04-03","NY Times Health",9
+"2014-04-04","NY Times Health",7
+"2014-04-05","NY Times Health",1
+"2014-04-06","NY Times Health",1
+"2014-04-07","NY Times Health",11
+"2014-04-08","NY Times Health",7
+"2014-04-09","NY Times Health",8
+"2014-04-10","NY Times Health",7
+"2014-04-11","NY Times Health",5
+"2014-04-12","NY Times Health",1
+"2014-04-13","NY Times Health",1
+"2014-04-14","NY Times Health",15
+"2014-04-15","NY Times Health",3
+"2014-04-16","NY Times Health",7
+"2014-04-17","NY Times Health",9
+"2014-04-18","NY Times Health",10
+"2014-04-19","NY Times Health",0
+"2014-04-20","NY Times Health",0
+"2014-04-21","NY Times Health",7
+"2014-04-22","NY Times Health",2
+"2014-04-23","NY Times Health",10
+"2014-04-24","NY Times Health",12
+"2014-04-25","NY Times Health",7
+"2014-04-26","NY Times Health",0
+"2014-04-27","NY Times Health",0
+"2014-04-28","NY Times Health",9
+"2014-04-29","NY Times Health",4
+"2014-04-30","NY Times Health",8
+"2014-05-01","NY Times Health",7
+"2014-05-02","NY Times Health",8
+"2014-05-03","NY Times Health",1
+"2014-05-04","NY Times Health",2
+"2014-05-05","NY Times Health",16
+"2014-05-06","NY Times Health",11
+"2014-05-07","NY Times Health",4
+"2014-05-08","NY Times Health",9
+"2014-05-09","NY Times Health",7
+"2014-05-10","NY Times Health",0
+"2014-05-11","NY Times Health",0
+"2014-05-12","NY Times Health",15
+"2014-05-13","NY Times Health",5
+"2014-05-14","NY Times Health",11
+"2014-05-15","NY Times Health",14
+"2014-05-16","NY Times Health",8
+"2014-05-17","NY Times Health",4
+"2014-05-18","NY Times Health",1
+"2014-05-19","NY Times Health",15
+"2014-05-20","NY Times Health",11
+"2014-05-21","NY Times Health",6
+"2014-05-22","NY Times Health",12
+"2014-05-23","NY Times Health",7
+"2014-05-24","NY Times Health",0
+"2014-05-25","NY Times Health",0
+"2014-05-26","NY Times Health",14
+"2014-05-27","NY Times Health",9
+"2014-05-28","NY Times Health",7
+"2014-05-29","NY Times Health",16
+"2014-05-30","NY Times Health",10
+"2014-05-31","NY Times Health",3
+"2014-06-01","NY Times Health",4
+"2014-06-02","NY Times Health",11
+"2014-06-03","NY Times Health",10
+"2014-06-04","NY Times Health",9
+"2014-06-05","NY Times Health",7
+"2014-06-06","NY Times Health",8
+"2014-06-07","NY Times Health",1
+"2014-06-08","NY Times Health",2
+"2014-06-09","NY Times Health",14
+"2014-06-10","NY Times Health",8
+"2014-06-11","NY Times Health",9
+"2014-06-12","NY Times Health",12
+"2014-06-13","NY Times Health",7
+"2014-06-14","NY Times Health",3
+"2014-06-15","NY Times Health",2
+"2014-06-16","NY Times Health",20
+"2014-06-17","NY Times Health",9
+"2014-06-18","NY Times Health",10
+"2014-06-19","NY Times Health",8
+"2014-06-20","NY Times Health",10
+"2014-06-21","NY Times Health",4
+"2014-06-22","NY Times Health",2
+"2014-06-23","NY Times Health",21
+"2014-06-24","NY Times Health",15
+"2014-06-25","NY Times Health",10
+"2014-06-26","NY Times Health",14
+"2014-06-27","NY Times Health",15
+"2014-06-28","NY Times Health",4
+"2014-06-29","NY Times Health",1
+"2014-06-30","NY Times Health",35
+"2014-07-01","NY Times Health",7
+"2014-07-02","NY Times Health",15
+"2014-07-03","NY Times Health",20
+"2014-07-04","NY Times Health",3
+"2014-07-05","NY Times Health",5
+"2014-07-06","NY Times Health",0
+"2014-07-07","NY Times Health",18
+"2014-07-08","NY Times Health",8
+"2014-07-09","NY Times Health",14
+"2014-07-10","NY Times Health",13
+"2014-07-11","NY Times Health",9
+"2014-07-12","NY Times Health",4
+"2014-07-13","NY Times Health",5
+"2014-07-14","NY Times Health",22
+"2014-07-15","NY Times Health",10
+"2014-07-16","NY Times Health",25
+"2014-07-17","NY Times Health",22
+"2014-07-18","NY Times Health",18
+"2014-07-19","NY Times Health",2
+"2014-07-20","NY Times Health",2
+"2014-07-21","NY Times Health",23
+"2014-07-22","NY Times Health",10
+"2014-07-23","NY Times Health",14
+"2014-07-24","NY Times Health",13
+"2014-07-25","NY Times Health",11
+"2014-07-26","NY Times Health",1
+"2014-07-27","NY Times Health",0
+"2014-07-28","NY Times Health",18
+"2014-07-29","NY Times Health",12
+"2014-07-30","NY Times Health",16
+"2014-07-31","NY Times Health",12
+"2014-08-01","NY Times Health",21
+"2014-08-02","NY Times Health",5
+"2014-08-03","NY Times Health",3
+"2014-08-04","NY Times Health",25
+"2014-08-05","NY Times Health",14
+"2014-08-06","NY Times Health",24
+"2014-08-07","NY Times Health",22
+"2014-08-08","NY Times Health",27
+"2014-08-09","NY Times Health",11
+"2014-08-10","NY Times Health",7
+"2014-08-11","NY Times Health",23
+"2014-08-12","NY Times Health",22
+"2014-08-13","NY Times Health",19
+"2014-08-14","NY Times Health",18
+"2014-08-15","NY Times Health",17
+"2014-08-16","NY Times Health",24
+"2014-08-17","NY Times Health",12
+"2014-08-18","NY Times Health",30
+"2014-08-19","NY Times Health",18
+"2014-08-20","NY Times Health",14
+"2014-08-21","NY Times Health",17
+"2014-08-22","NY Times Health",13
+"2014-08-23","NY Times Health",15
+"2014-08-24","NY Times Health",15
+"2014-08-25","NY Times Health",24
+"2014-08-26","NY Times Health",21
+"2014-08-27","NY Times Health",15
+"2014-08-28","NY Times Health",27
+"2014-08-29","NY Times Health",12
+"2014-08-30","NY Times Health",11
+"2014-08-31","NY Times Health",0
+"2014-09-01","NY Times Health",19
+"2014-09-02","NY Times Health",15
+"2014-09-03","NY Times Health",45
+"2014-09-04","NY Times Health",22
+"2014-09-05","NY Times Health",18
+"2014-09-06","NY Times Health",4
+"2014-09-07","NY Times Health",8
+"2014-09-08","NY Times Health",20
+"2014-09-09","NY Times Health",18
+"2014-09-10","NY Times Health",16
+"2014-09-11","NY Times Health",21
+"2014-09-12","NY Times Health",8
+"2014-09-13","NY Times Health",5
+"2014-09-14","NY Times Health",3
+"2014-09-15","NY Times Health",13
+"2014-09-16","NY Times Health",24
+"2014-09-17","NY Times Health",26
+"2014-09-18","NY Times Health",20
+"2014-09-19","NY Times Health",22
+"2014-09-20","NY Times Health",14
+"2014-09-21","NY Times Health",7
+"2014-09-22","NY Times Health",11
+"2014-09-23","NY Times Health",18
+"2014-09-24","NY Times Health",17
+"2014-09-25","NY Times Health",14
+"2014-09-26","NY Times Health",20
+"2014-09-27","NY Times Health",4
+"2014-09-28","NY Times Health",10
+"2014-09-29","NY Times Health",18
+"2014-09-30","NY Times Health",43
+"2014-10-01","NY Times Health",16
+"2014-10-02","NY Times Health",42
+"2014-10-03","NY Times Health",31
+"2014-10-04","NY Times Health",12
+"2014-10-05","NY Times Health",3
+"2014-10-06","NY Times Health",38
+"2014-10-07","NY Times Health",11
+"2014-10-08","NY Times Health",38
+"2014-10-09","NY Times Health",11
+"2014-10-10","NY Times Health",14
+"2014-10-11","NY Times Health",18
+"2014-10-12","NY Times Health",12
+"2014-10-13","NY Times Health",24
+"2014-10-14","NY Times Health",12
+"2014-10-15","NY Times Health",34
+"2014-10-16","NY Times Health",29
+"2014-10-17","NY Times Health",29
+"2014-10-18","NY Times Health",8
+"2014-10-19","NY Times Health",2
+"2014-10-20","NY Times Health",31
+"2014-10-21","NY Times Health",18
+"2014-10-22","NY Times Health",18
+"2014-10-23","NY Times Health",9
+"2014-10-24","NY Times Health",88
+"2014-10-25","NY Times Health",18
+"2014-10-26","NY Times Health",7
+"2014-10-27","NY Times Health",32
+"2014-10-28","NY Times Health",18
+"2014-10-29","NY Times Health",15
+"2014-10-30","NY Times Health",15
+"2014-10-31","NY Times Health",8
+"2014-11-01","NY Times Health",4
+"2014-11-02","NY Times Health",6
+"2014-11-03","NY Times Health",14
+"2014-11-04","NY Times Health",8
+"2014-11-05","NY Times Health",13
+"2014-11-06","NY Times Health",6
+"2014-11-07","NY Times Health",11
+"2014-11-08","NY Times Health",3
+"2014-11-09","NY Times Health",0
+"2014-11-10","NY Times Health",17
+"2014-11-11","NY Times Health",13
+"2014-11-12","NY Times Health",10
+"2014-11-13","NY Times Health",12
+"2014-11-14","NY Times Health",14
+"2014-11-15","NY Times Health",12
+"2014-11-16","NY Times Health",3
+"2014-11-17","NY Times Health",17
+"2014-11-18","NY Times Health",10
+"2014-11-19","NY Times Health",13
+"2014-11-20","NY Times Health",19
+"2014-11-21","NY Times Health",14
+"2014-11-22","NY Times Health",4
+"2014-11-23","NY Times Health",0
+"2014-11-24","NY Times Health",13
+"2014-11-25","NY Times Health",22
+"2014-11-26","NY Times Health",13
+"2014-11-27","NY Times Health",8
+"2014-11-28","NY Times Health",7
+"2014-11-29","NY Times Health",5
+"2014-11-30","NY Times Health",2
+"2014-12-01","NY Times Health",21
+"2014-12-02","NY Times Health",14
+"2014-12-03","NY Times Health",11
+"2014-12-04","NY Times Health",19
+"2014-12-05","NY Times Health",10
+"2014-12-06","NY Times Health",1
+"2014-12-07","NY Times Health",3
+"2014-12-08","NY Times Health",15
+"2014-12-09","NY Times Health",15
+"2014-12-10","NY Times Health",7
+"2014-12-11","NY Times Health",15
+"2014-12-12","NY Times Health",6
+"2014-12-13","NY Times Health",1
+"2014-12-14","NY Times Health",1
+"2014-12-15","NY Times Health",10
+"2014-12-16","NY Times Health",16
+"2014-12-17","NY Times Health",11
+"2014-12-18","NY Times Health",6
+"2014-12-19","NY Times Health",5
+"2014-12-20","NY Times Health",3
+"2014-12-21","NY Times Health",1
+"2014-12-22","NY Times Health",11
+"2014-12-23","NY Times Health",12
+"2014-12-24","NY Times Health",16
+"2014-12-25","NY Times Health",2
+"2014-12-26","NY Times Health",7
+"2014-12-27","NY Times Health",1
+"2014-12-28","NY Times Health",0
+"2014-12-29","NY Times Health",0
+"2014-12-30","NY Times Health",0
+"2014-12-31","NY Times Health",0
+"2014-01-01","Reuters Health",0
+"2014-01-02","Reuters Health",0
+"2014-01-03","Reuters Health",0
+"2014-01-04","Reuters Health",0
+"2014-01-05","Reuters Health",0
+"2014-01-06","Reuters Health",0
+"2014-01-07","Reuters Health",0
+"2014-01-08","Reuters Health",0
+"2014-01-09","Reuters Health",0
+"2014-01-10","Reuters Health",0
+"2014-01-11","Reuters Health",0
+"2014-01-12","Reuters Health",0
+"2014-01-13","Reuters Health",0
+"2014-01-14","Reuters Health",0
+"2014-01-15","Reuters Health",0
+"2014-01-16","Reuters Health",0
+"2014-01-17","Reuters Health",0
+"2014-01-18","Reuters Health",0
+"2014-01-19","Reuters Health",0
+"2014-01-20","Reuters Health",0
+"2014-01-21","Reuters Health",0
+"2014-01-22","Reuters Health",0
+"2014-01-23","Reuters Health",0
+"2014-01-24","Reuters Health",0
+"2014-01-25","Reuters Health",0
+"2014-01-26","Reuters Health",0
+"2014-01-27","Reuters Health",0
+"2014-01-28","Reuters Health",0
+"2014-01-29","Reuters Health",0
+"2014-01-30","Reuters Health",0
+"2014-01-31","Reuters Health",0
+"2014-02-01","Reuters Health",0
+"2014-02-02","Reuters Health",0
+"2014-02-03","Reuters Health",0
+"2014-02-04","Reuters Health",0
+"2014-02-05","Reuters Health",0
+"2014-02-06","Reuters Health",0
+"2014-02-07","Reuters Health",0
+"2014-02-08","Reuters Health",0
+"2014-02-09","Reuters Health",0
+"2014-02-10","Reuters Health",0
+"2014-02-11","Reuters Health",0
+"2014-02-12","Reuters Health",0
+"2014-02-13","Reuters Health",0
+"2014-02-14","Reuters Health",0
+"2014-02-15","Reuters Health",0
+"2014-02-16","Reuters Health",0
+"2014-02-17","Reuters Health",0
+"2014-02-18","Reuters Health",0
+"2014-02-19","Reuters Health",0
+"2014-02-20","Reuters Health",0
+"2014-02-21","Reuters Health",0
+"2014-02-22","Reuters Health",0
+"2014-02-23","Reuters Health",0
+"2014-02-24","Reuters Health",0
+"2014-02-25","Reuters Health",0
+"2014-02-26","Reuters Health",0
+"2014-02-27","Reuters Health",0
+"2014-02-28","Reuters Health",0
+"2014-03-01","Reuters Health",0
+"2014-03-02","Reuters Health",0
+"2014-03-03","Reuters Health",0
+"2014-03-04","Reuters Health",0
+"2014-03-05","Reuters Health",0
+"2014-03-06","Reuters Health",0
+"2014-03-07","Reuters Health",0
+"2014-03-08","Reuters Health",0
+"2014-03-09","Reuters Health",0
+"2014-03-10","Reuters Health",0
+"2014-03-11","Reuters Health",0
+"2014-03-12","Reuters Health",0
+"2014-03-13","Reuters Health",0
+"2014-03-14","Reuters Health",0
+"2014-03-15","Reuters Health",0
+"2014-03-16","Reuters Health",0
+"2014-03-17","Reuters Health",0
+"2014-03-18","Reuters Health",0
+"2014-03-19","Reuters Health",0
+"2014-03-20","Reuters Health",0
+"2014-03-21","Reuters Health",0
+"2014-03-22","Reuters Health",0
+"2014-03-23","Reuters Health",0
+"2014-03-24","Reuters Health",0
+"2014-03-25","Reuters Health",0
+"2014-03-26","Reuters Health",0
+"2014-03-27","Reuters Health",0
+"2014-03-28","Reuters Health",0
+"2014-03-29","Reuters Health",0
+"2014-03-30","Reuters Health",0
+"2014-03-31","Reuters Health",0
+"2014-04-01","Reuters Health",0
+"2014-04-02","Reuters Health",0
+"2014-04-03","Reuters Health",0
+"2014-04-04","Reuters Health",0
+"2014-04-05","Reuters Health",0
+"2014-04-06","Reuters Health",0
+"2014-04-07","Reuters Health",0
+"2014-04-08","Reuters Health",0
+"2014-04-09","Reuters Health",0
+"2014-04-10","Reuters Health",0
+"2014-04-11","Reuters Health",0
+"2014-04-12","Reuters Health",0
+"2014-04-13","Reuters Health",0
+"2014-04-14","Reuters Health",0
+"2014-04-15","Reuters Health",0
+"2014-04-16","Reuters Health",0
+"2014-04-17","Reuters Health",0
+"2014-04-18","Reuters Health",0
+"2014-04-19","Reuters Health",0
+"2014-04-20","Reuters Health",0
+"2014-04-21","Reuters Health",0
+"2014-04-22","Reuters Health",0
+"2014-04-23","Reuters Health",0
+"2014-04-24","Reuters Health",0
+"2014-04-25","Reuters Health",0
+"2014-04-26","Reuters Health",0
+"2014-04-27","Reuters Health",0
+"2014-04-28","Reuters Health",0
+"2014-04-29","Reuters Health",0
+"2014-04-30","Reuters Health",0
+"2014-05-01","Reuters Health",0
+"2014-05-02","Reuters Health",0
+"2014-05-03","Reuters Health",0
+"2014-05-04","Reuters Health",0
+"2014-05-05","Reuters Health",0
+"2014-05-06","Reuters Health",0
+"2014-05-07","Reuters Health",0
+"2014-05-08","Reuters Health",0
+"2014-05-09","Reuters Health",0
+"2014-05-10","Reuters Health",0
+"2014-05-11","Reuters Health",0
+"2014-05-12","Reuters Health",0
+"2014-05-13","Reuters Health",0
+"2014-05-14","Reuters Health",0
+"2014-05-15","Reuters Health",0
+"2014-05-16","Reuters Health",0
+"2014-05-17","Reuters Health",0
+"2014-05-18","Reuters Health",0
+"2014-05-19","Reuters Health",0
+"2014-05-20","Reuters Health",0
+"2014-05-21","Reuters Health",0
+"2014-05-22","Reuters Health",0
+"2014-05-23","Reuters Health",0
+"2014-05-24","Reuters Health",0
+"2014-05-25","Reuters Health",0
+"2014-05-26","Reuters Health",0
+"2014-05-27","Reuters Health",0
+"2014-05-28","Reuters Health",0
+"2014-05-29","Reuters Health",0
+"2014-05-30","Reuters Health",0
+"2014-05-31","Reuters Health",0
+"2014-06-01","Reuters Health",0
+"2014-06-02","Reuters Health",0
+"2014-06-03","Reuters Health",0
+"2014-06-04","Reuters Health",0
+"2014-06-05","Reuters Health",0
+"2014-06-06","Reuters Health",0
+"2014-06-07","Reuters Health",0
+"2014-06-08","Reuters Health",0
+"2014-06-09","Reuters Health",0
+"2014-06-10","Reuters Health",0
+"2014-06-11","Reuters Health",0
+"2014-06-12","Reuters Health",0
+"2014-06-13","Reuters Health",0
+"2014-06-14","Reuters Health",0
+"2014-06-15","Reuters Health",0
+"2014-06-16","Reuters Health",0
+"2014-06-17","Reuters Health",0
+"2014-06-18","Reuters Health",3
+"2014-06-19","Reuters Health",18
+"2014-06-20","Reuters Health",13
+"2014-06-21","Reuters Health",3
+"2014-06-22","Reuters Health",0
+"2014-06-23","Reuters Health",14
+"2014-06-24","Reuters Health",16
+"2014-06-25","Reuters Health",14
+"2014-06-26","Reuters Health",14
+"2014-06-27","Reuters Health",19
+"2014-06-28","Reuters Health",0
+"2014-06-29","Reuters Health",2
+"2014-06-30","Reuters Health",15
+"2014-07-01","Reuters Health",10
+"2014-07-02","Reuters Health",10
+"2014-07-03","Reuters Health",12
+"2014-07-04","Reuters Health",5
+"2014-07-05","Reuters Health",0
+"2014-07-06","Reuters Health",2
+"2014-07-07","Reuters Health",8
+"2014-07-08","Reuters Health",14
+"2014-07-09","Reuters Health",17
+"2014-07-10","Reuters Health",19
+"2014-07-11","Reuters Health",16
+"2014-07-12","Reuters Health",2
+"2014-07-13","Reuters Health",2
+"2014-07-14","Reuters Health",15
+"2014-07-15","Reuters Health",16
+"2014-07-16","Reuters Health",19
+"2014-07-17","Reuters Health",11
+"2014-07-18","Reuters Health",10
+"2014-07-19","Reuters Health",2
+"2014-07-20","Reuters Health",1
+"2014-07-21","Reuters Health",13
+"2014-07-22","Reuters Health",22
+"2014-07-23","Reuters Health",21
+"2014-07-24","Reuters Health",28
+"2014-07-25","Reuters Health",14
+"2014-07-26","Reuters Health",1
+"2014-07-27","Reuters Health",3
+"2014-07-28","Reuters Health",23
+"2014-07-29","Reuters Health",19
+"2014-07-30","Reuters Health",21
+"2014-07-31","Reuters Health",30
+"2014-08-01","Reuters Health",19
+"2014-08-02","Reuters Health",5
+"2014-08-03","Reuters Health",5
+"2014-08-04","Reuters Health",22
+"2014-08-05","Reuters Health",20
+"2014-08-06","Reuters Health",23
+"2014-08-07","Reuters Health",17
+"2014-08-08","Reuters Health",16
+"2014-08-09","Reuters Health",4
+"2014-08-10","Reuters Health",5
+"2014-08-11","Reuters Health",16
+"2014-08-12","Reuters Health",18
+"2014-08-13","Reuters Health",23
+"2014-08-14","Reuters Health",13
+"2014-08-15","Reuters Health",28
+"2014-08-16","Reuters Health",3
+"2014-08-17","Reuters Health",7
+"2014-08-18","Reuters Health",17
+"2014-08-19","Reuters Health",18
+"2014-08-20","Reuters Health",23
+"2014-08-21","Reuters Health",27
+"2014-08-22","Reuters Health",18
+"2014-08-23","Reuters Health",5
+"2014-08-24","Reuters Health",6
+"2014-08-25","Reuters Health",18
+"2014-08-26","Reuters Health",12
+"2014-08-27","Reuters Health",14
+"2014-08-28","Reuters Health",18
+"2014-08-29","Reuters Health",14
+"2014-08-30","Reuters Health",5
+"2014-08-31","Reuters Health",5
+"2014-09-01","Reuters Health",12
+"2014-09-02","Reuters Health",19
+"2014-09-03","Reuters Health",25
+"2014-09-04","Reuters Health",23
+"2014-09-05","Reuters Health",12
+"2014-09-06","Reuters Health",4
+"2014-09-07","Reuters Health",4
+"2014-09-08","Reuters Health",30
+"2014-09-09","Reuters Health",15
+"2014-09-10","Reuters Health",12
+"2014-09-11","Reuters Health",27
+"2014-09-12","Reuters Health",11
+"2014-09-13","Reuters Health",0
+"2014-09-14","Reuters Health",0
+"2014-09-15","Reuters Health",17
+"2014-09-16","Reuters Health",26
+"2014-09-17","Reuters Health",26
+"2014-09-18","Reuters Health",25
+"2014-09-19","Reuters Health",17
+"2014-09-20","Reuters Health",4
+"2014-09-21","Reuters Health",2
+"2014-09-22","Reuters Health",18
+"2014-09-23","Reuters Health",18
+"2014-09-24","Reuters Health",26
+"2014-09-25","Reuters Health",25
+"2014-09-26","Reuters Health",39
+"2014-09-27","Reuters Health",5
+"2014-09-28","Reuters Health",8
+"2014-09-29","Reuters Health",18
+"2014-09-30","Reuters Health",35
+"2014-10-01","Reuters Health",47
+"2014-10-02","Reuters Health",41
+"2014-10-03","Reuters Health",26
+"2014-10-04","Reuters Health",13
+"2014-10-05","Reuters Health",10
+"2014-10-06","Reuters Health",33
+"2014-10-07","Reuters Health",29
+"2014-10-08","Reuters Health",48
+"2014-10-09","Reuters Health",25
+"2014-10-10","Reuters Health",30
+"2014-10-11","Reuters Health",10
+"2014-10-12","Reuters Health",11
+"2014-10-13","Reuters Health",29
+"2014-10-14","Reuters Health",44
+"2014-10-15","Reuters Health",56
+"2014-10-16","Reuters Health",58
+"2014-10-17","Reuters Health",35
+"2014-10-18","Reuters Health",9
+"2014-10-19","Reuters Health",8
+"2014-10-20","Reuters Health",30
+"2014-10-21","Reuters Health",25
+"2014-10-22","Reuters Health",29
+"2014-10-23","Reuters Health",27
+"2014-10-24","Reuters Health",41
+"2014-10-25","Reuters Health",9
+"2014-10-26","Reuters Health",12
+"2014-10-27","Reuters Health",25
+"2014-10-28","Reuters Health",41
+"2014-10-29","Reuters Health",26
+"2014-10-30","Reuters Health",33
+"2014-10-31","Reuters Health",31
+"2014-11-01","Reuters Health",4
+"2014-11-02","Reuters Health",3
+"2014-11-03","Reuters Health",24
+"2014-11-04","Reuters Health",25
+"2014-11-05","Reuters Health",22
+"2014-11-06","Reuters Health",22
+"2014-11-07","Reuters Health",28
+"2014-11-08","Reuters Health",5
+"2014-11-09","Reuters Health",1
+"2014-11-10","Reuters Health",21
+"2014-11-11","Reuters Health",22
+"2014-11-12","Reuters Health",25
+"2014-11-13","Reuters Health",22
+"2014-11-14","Reuters Health",20
+"2014-11-15","Reuters Health",9
+"2014-11-16","Reuters Health",9
+"2014-11-17","Reuters Health",24
+"2014-11-18","Reuters Health",20
+"2014-11-19","Reuters Health",24
+"2014-11-20","Reuters Health",27
+"2014-11-21","Reuters Health",23
+"2014-11-22","Reuters Health",5
+"2014-11-23","Reuters Health",2
+"2014-11-24","Reuters Health",20
+"2014-11-25","Reuters Health",24
+"2014-11-26","Reuters Health",21
+"2014-11-27","Reuters Health",15
+"2014-11-28","Reuters Health",13
+"2014-11-29","Reuters Health",6
+"2014-11-30","Reuters Health",3
+"2014-12-01","Reuters Health",19
+"2014-12-02","Reuters Health",25
+"2014-12-03","Reuters Health",25
+"2014-12-04","Reuters Health",22
+"2014-12-05","Reuters Health",17
+"2014-12-06","Reuters Health",10
+"2014-12-07","Reuters Health",1
+"2014-12-08","Reuters Health",15
+"2014-12-09","Reuters Health",19
+"2014-12-10","Reuters Health",22
+"2014-12-11","Reuters Health",21
+"2014-12-12","Reuters Health",14
+"2014-12-13","Reuters Health",0
+"2014-12-14","Reuters Health",1
+"2014-12-15","Reuters Health",13
+"2014-12-16","Reuters Health",20
+"2014-12-17","Reuters Health",20
+"2014-12-18","Reuters Health",19
+"2014-12-19","Reuters Health",21
+"2014-12-20","Reuters Health",6
+"2014-12-21","Reuters Health",3
+"2014-12-22","Reuters Health",22
+"2014-12-23","Reuters Health",19
+"2014-12-24","Reuters Health",13
+"2014-12-25","Reuters Health",6
+"2014-12-26","Reuters Health",4
+"2014-12-27","Reuters Health",0
+"2014-12-28","Reuters Health",3
+"2014-12-29","Reuters Health",10
+"2014-12-30","Reuters Health",12
+"2014-12-31","Reuters Health",13
+"2014-01-01","WSJ Health",2
+"2014-01-02","WSJ Health",3
+"2014-01-03","WSJ Health",5
+"2014-01-04","WSJ Health",1
+"2014-01-05","WSJ Health",0
+"2014-01-06","WSJ Health",7
+"2014-01-07","WSJ Health",13
+"2014-01-08","WSJ Health",13
+"2014-01-09","WSJ Health",14
+"2014-01-10","WSJ Health",9
+"2014-01-11","WSJ Health",4
+"2014-01-12","WSJ Health",1
+"2014-01-13","WSJ Health",10
+"2014-01-14","WSJ Health",13
+"2014-01-15","WSJ Health",13
+"2014-01-16","WSJ Health",15
+"2014-01-17","WSJ Health",10
+"2014-01-18","WSJ Health",2
+"2014-01-19","WSJ Health",0
+"2014-01-20","WSJ Health",1
+"2014-01-21","WSJ Health",6
+"2014-01-22","WSJ Health",6
+"2014-01-23","WSJ Health",4
+"2014-01-24","WSJ Health",8
+"2014-01-25","WSJ Health",3
+"2014-01-26","WSJ Health",1
+"2014-01-27","WSJ Health",9
+"2014-01-28","WSJ Health",9
+"2014-01-29","WSJ Health",10
+"2014-01-30","WSJ Health",10
+"2014-01-31","WSJ Health",10
+"2014-02-01","WSJ Health",2
+"2014-02-02","WSJ Health",1
+"2014-02-03","WSJ Health",7
+"2014-02-04","WSJ Health",19
+"2014-02-05","WSJ Health",19
+"2014-02-06","WSJ Health",11
+"2014-02-07","WSJ Health",11
+"2014-02-08","WSJ Health",1
+"2014-02-09","WSJ Health",1
+"2014-02-10","WSJ Health",22
+"2014-02-11","WSJ Health",13
+"2014-02-12","WSJ Health",9
+"2014-02-13","WSJ Health",12
+"2014-02-14","WSJ Health",7
+"2014-02-15","WSJ Health",6
+"2014-02-16","WSJ Health",0
+"2014-02-17","WSJ Health",1
+"2014-02-18","WSJ Health",20
+"2014-02-19","WSJ Health",16
+"2014-02-20","WSJ Health",11
+"2014-02-21","WSJ Health",1
+"2014-02-22","WSJ Health",2
+"2014-02-23","WSJ Health",1
+"2014-02-24","WSJ Health",20
+"2014-02-25","WSJ Health",20
+"2014-02-26","WSJ Health",8
+"2014-02-27","WSJ Health",12
+"2014-02-28","WSJ Health",9
+"2014-03-01","WSJ Health",5
+"2014-03-02","WSJ Health",1
+"2014-03-03","WSJ Health",9
+"2014-03-04","WSJ Health",8
+"2014-03-05","WSJ Health",11
+"2014-03-06","WSJ Health",15
+"2014-03-07","WSJ Health",8
+"2014-03-08","WSJ Health",1
+"2014-03-09","WSJ Health",1
+"2014-03-10","WSJ Health",12
+"2014-03-11","WSJ Health",12
+"2014-03-12","WSJ Health",7
+"2014-03-13","WSJ Health",6
+"2014-03-14","WSJ Health",5
+"2014-03-15","WSJ Health",2
+"2014-03-16","WSJ Health",0
+"2014-03-17","WSJ Health",6
+"2014-03-18","WSJ Health",11
+"2014-03-19","WSJ Health",8
+"2014-03-20","WSJ Health",11
+"2014-03-21","WSJ Health",6
+"2014-03-22","WSJ Health",1
+"2014-03-23","WSJ Health",1
+"2014-03-24","WSJ Health",12
+"2014-03-25","WSJ Health",24
+"2014-03-26","WSJ Health",13
+"2014-03-27","WSJ Health",15
+"2014-03-28","WSJ Health",12
+"2014-03-29","WSJ Health",8
+"2014-03-30","WSJ Health",4
+"2014-03-31","WSJ Health",16
+"2014-04-01","WSJ Health",18
+"2014-04-02","WSJ Health",13
+"2014-04-03","WSJ Health",8
+"2014-04-04","WSJ Health",13
+"2014-04-05","WSJ Health",0
+"2014-04-06","WSJ Health",0
+"2014-04-07","WSJ Health",6
+"2014-04-08","WSJ Health",15
+"2014-04-09","WSJ Health",10
+"2014-04-10","WSJ Health",11
+"2014-04-11","WSJ Health",10
+"2014-04-12","WSJ Health",1
+"2014-04-13","WSJ Health",0
+"2014-04-14","WSJ Health",1
+"2014-04-15","WSJ Health",5
+"2014-04-16","WSJ Health",5
+"2014-04-17","WSJ Health",1
+"2014-04-18","WSJ Health",4
+"2014-04-19","WSJ Health",2
+"2014-04-20","WSJ Health",0
+"2014-04-21","WSJ Health",11
+"2014-04-22","WSJ Health",12
+"2014-04-23","WSJ Health",15
+"2014-04-24","WSJ Health",14
+"2014-04-25","WSJ Health",17
+"2014-04-26","WSJ Health",2
+"2014-04-27","WSJ Health",1
+"2014-04-28","WSJ Health",9
+"2014-04-29","WSJ Health",7
+"2014-04-30","WSJ Health",6
+"2014-05-01","WSJ Health",11
+"2014-05-02","WSJ Health",9
+"2014-05-03","WSJ Health",6
+"2014-05-04","WSJ Health",0
+"2014-05-05","WSJ Health",9
+"2014-05-06","WSJ Health",12
+"2014-05-07","WSJ Health",9
+"2014-05-08","WSJ Health",13
+"2014-05-09","WSJ Health",9
+"2014-05-10","WSJ Health",1
+"2014-05-11","WSJ Health",2
+"2014-05-12","WSJ Health",10
+"2014-05-13","WSJ Health",15
+"2014-05-14","WSJ Health",13
+"2014-05-15","WSJ Health",6
+"2014-05-16","WSJ Health",11
+"2014-05-17","WSJ Health",0
+"2014-05-18","WSJ Health",1
+"2014-05-19","WSJ Health",18
+"2014-05-20","WSJ Health",10
+"2014-05-21","WSJ Health",12
+"2014-05-22","WSJ Health",6
+"2014-05-23","WSJ Health",3
+"2014-05-24","WSJ Health",1
+"2014-05-25","WSJ Health",0
+"2014-05-26","WSJ Health",0
+"2014-05-27","WSJ Health",10
+"2014-05-28","WSJ Health",10
+"2014-05-29","WSJ Health",10
+"2014-05-30","WSJ Health",10
+"2014-05-31","WSJ Health",4
+"2014-06-01","WSJ Health",0
+"2014-06-02","WSJ Health",10
+"2014-06-03","WSJ Health",12
+"2014-06-04","WSJ Health",5
+"2014-06-05","WSJ Health",9
+"2014-06-06","WSJ Health",11
+"2014-06-07","WSJ Health",0
+"2014-06-08","WSJ Health",1
+"2014-06-09","WSJ Health",10
+"2014-06-10","WSJ Health",24
+"2014-06-11","WSJ Health",11
+"2014-06-12","WSJ Health",7
+"2014-06-13","WSJ Health",2
+"2014-06-14","WSJ Health",1
+"2014-06-15","WSJ Health",0
+"2014-06-16","WSJ Health",9
+"2014-06-17","WSJ Health",9
+"2014-06-18","WSJ Health",5
+"2014-06-19","WSJ Health",12
+"2014-06-20","WSJ Health",11
+"2014-06-21","WSJ Health",1
+"2014-06-22","WSJ Health",0
+"2014-06-23","WSJ Health",13
+"2014-06-24","WSJ Health",12
+"2014-06-25","WSJ Health",13
+"2014-06-26","WSJ Health",9
+"2014-06-27","WSJ Health",5
+"2014-06-28","WSJ Health",1
+"2014-06-29","WSJ Health",1
+"2014-06-30","WSJ Health",1
+"2014-07-01","WSJ Health",4
+"2014-07-02","WSJ Health",0
+"2014-07-03","WSJ Health",1
+"2014-07-04","WSJ Health",0
+"2014-07-05","WSJ Health",2
+"2014-07-06","WSJ Health",0
+"2014-07-07","WSJ Health",10
+"2014-07-08","WSJ Health",16
+"2014-07-09","WSJ Health",12
+"2014-07-10","WSJ Health",12
+"2014-07-11","WSJ Health",16
+"2014-07-12","WSJ Health",1
+"2014-07-13","WSJ Health",1
+"2014-07-14","WSJ Health",10
+"2014-07-15","WSJ Health",18
+"2014-07-16","WSJ Health",14
+"2014-07-17","WSJ Health",17
+"2014-07-18","WSJ Health",12
+"2014-07-19","WSJ Health",0
+"2014-07-20","WSJ Health",0
+"2014-07-21","WSJ Health",13
+"2014-07-22","WSJ Health",24
+"2014-07-23","WSJ Health",17
+"2014-07-24","WSJ Health",15
+"2014-07-25","WSJ Health",13
+"2014-07-26","WSJ Health",1
+"2014-07-27","WSJ Health",0
+"2014-07-28","WSJ Health",14
+"2014-07-29","WSJ Health",29
+"2014-07-30","WSJ Health",22
+"2014-07-31","WSJ Health",13
+"2014-08-01","WSJ Health",24
+"2014-08-02","WSJ Health",3
+"2014-08-03","WSJ Health",1
+"2014-08-04","WSJ Health",17
+"2014-08-05","WSJ Health",22
+"2014-08-06","WSJ Health",10
+"2014-08-07","WSJ Health",15
+"2014-08-08","WSJ Health",11
+"2014-08-09","WSJ Health",1
+"2014-08-10","WSJ Health",1
+"2014-08-11","WSJ Health",4
+"2014-08-12","WSJ Health",15
+"2014-08-13","WSJ Health",15
+"2014-08-14","WSJ Health",22
+"2014-08-15","WSJ Health",18
+"2014-08-16","WSJ Health",4
+"2014-08-17","WSJ Health",0
+"2014-08-18","WSJ Health",11
+"2014-08-19","WSJ Health",13
+"2014-08-20","WSJ Health",6
+"2014-08-21","WSJ Health",10
+"2014-08-22","WSJ Health",8
+"2014-08-23","WSJ Health",0
+"2014-08-24","WSJ Health",1
+"2014-08-25","WSJ Health",8
+"2014-08-26","WSJ Health",15
+"2014-08-27","WSJ Health",12
+"2014-08-28","WSJ Health",2
+"2014-08-29","WSJ Health",0
+"2014-08-30","WSJ Health",0
+"2014-08-31","WSJ Health",1
+"2014-09-01","WSJ Health",0
+"2014-09-02","WSJ Health",16
+"2014-09-03","WSJ Health",17
+"2014-09-04","WSJ Health",27
+"2014-09-05","WSJ Health",17
+"2014-09-06","WSJ Health",1
+"2014-09-07","WSJ Health",4
+"2014-09-08","WSJ Health",22
+"2014-09-09","WSJ Health",14
+"2014-09-10","WSJ Health",15
+"2014-09-11","WSJ Health",11
+"2014-09-12","WSJ Health",9
+"2014-09-13","WSJ Health",4
+"2014-09-14","WSJ Health",0
+"2014-09-15","WSJ Health",23
+"2014-09-16","WSJ Health",21
+"2014-09-17","WSJ Health",12
+"2014-09-18","WSJ Health",8
+"2014-09-19","WSJ Health",11
+"2014-09-20","WSJ Health",1
+"2014-09-21","WSJ Health",2
+"2014-09-22","WSJ Health",16
+"2014-09-23","WSJ Health",18
+"2014-09-24","WSJ Health",20
+"2014-09-25","WSJ Health",13
+"2014-09-26","WSJ Health",10
+"2014-09-27","WSJ Health",1
+"2014-09-28","WSJ Health",0
+"2014-09-29","WSJ Health",16
+"2014-09-30","WSJ Health",20
+"2014-10-01","WSJ Health",10
+"2014-10-02","WSJ Health",21
+"2014-10-03","WSJ Health",18
+"2014-10-04","WSJ Health",3
+"2014-10-05","WSJ Health",3
+"2014-10-06","WSJ Health",6
+"2014-10-07","WSJ Health",18
+"2014-10-08","WSJ Health",17
+"2014-10-09","WSJ Health",19
+"2014-10-10","WSJ Health",13
+"2014-10-11","WSJ Health",3
+"2014-10-12","WSJ Health",7
+"2014-10-13","WSJ Health",16
+"2014-10-14","WSJ Health",16
+"2014-10-15","WSJ Health",24
+"2014-10-16","WSJ Health",21
+"2014-10-17","WSJ Health",26
+"2014-10-18","WSJ Health",1
+"2014-10-19","WSJ Health",2
+"2014-10-20","WSJ Health",15
+"2014-10-21","WSJ Health",12
+"2014-10-22","WSJ Health",18
+"2014-10-23","WSJ Health",17
+"2014-10-24","WSJ Health",17
+"2014-10-25","WSJ Health",4
+"2014-10-26","WSJ Health",4
+"2014-10-27","WSJ Health",13
+"2014-10-28","WSJ Health",14
+"2014-10-29","WSJ Health",12
+"2014-10-30","WSJ Health",11
+"2014-10-31","WSJ Health",10
+"2014-11-01","WSJ Health",2
+"2014-11-02","WSJ Health",0
+"2014-11-03","WSJ Health",10
+"2014-11-04","WSJ Health",11
+"2014-11-05","WSJ Health",13
+"2014-11-06","WSJ Health",6
+"2014-11-07","WSJ Health",12
+"2014-11-08","WSJ Health",1
+"2014-11-09","WSJ Health",0
+"2014-11-10","WSJ Health",16
+"2014-11-11","WSJ Health",18
+"2014-11-12","WSJ Health",12
+"2014-11-13","WSJ Health",12
+"2014-11-14","WSJ Health",16
+"2014-11-15","WSJ Health",4
+"2014-11-16","WSJ Health",0
+"2014-11-17","WSJ Health",22
+"2014-11-18","WSJ Health",14
+"2014-11-19","WSJ Health",9
+"2014-11-20","WSJ Health",9
+"2014-11-21","WSJ Health",12
+"2014-11-22","WSJ Health",0
+"2014-11-23","WSJ Health",0
+"2014-11-24","WSJ Health",11
+"2014-11-25","WSJ Health",16
+"2014-11-26","WSJ Health",10
+"2014-11-27","WSJ Health",2
+"2014-11-28","WSJ Health",3
+"2014-11-29","WSJ Health",0
+"2014-11-30","WSJ Health",0
+"2014-12-01","WSJ Health",10
+"2014-12-02","WSJ Health",14
+"2014-12-03","WSJ Health",13
+"2014-12-04","WSJ Health",15
+"2014-12-05","WSJ Health",10
+"2014-12-06","WSJ Health",1
+"2014-12-07","WSJ Health",0
+"2014-12-08","WSJ Health",10
+"2014-12-09","WSJ Health",23
+"2014-12-10","WSJ Health",11
+"2014-12-11","WSJ Health",11
+"2014-12-12","WSJ Health",9
+"2014-12-13","WSJ Health",2
+"2014-12-14","WSJ Health",0
+"2014-12-15","WSJ Health",11
+"2014-12-16","WSJ Health",15
+"2014-12-17","WSJ Health",7
+"2014-12-18","WSJ Health",9
+"2014-12-19","WSJ Health",16
+"2014-12-20","WSJ Health",1
+"2014-12-21","WSJ Health",0
+"2014-12-22","WSJ Health",11
+"2014-12-23","WSJ Health",12
+"2014-12-24","WSJ Health",3
+"2014-12-25","WSJ Health",2
+"2014-12-26","WSJ Health",12
+"2014-12-27","WSJ Health",1
+"2014-12-28","WSJ Health",0
+"2014-12-29","WSJ Health",0
+"2014-12-30","WSJ Health",0
+"2014-12-31","WSJ Health",0

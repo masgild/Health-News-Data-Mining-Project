@@ -1,0 +1,5 @@
+source('R/analysis.R')
+prepared <- prepare_analysis()
+results <- analyze(prepared)
+write_results(results)
+print(results$study_summary, row.names = FALSE)
